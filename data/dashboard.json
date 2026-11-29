@@ -18,10 +18,28 @@
     "source": "PubMed",
     "status": "ready",
     "message": "Refresh complete.",
-    "last_attempt_at": "2026-11-28T04:37:03.085981+00:00",
-    "last_success_at": "2026-11-28T04:37:03.785480+00:00",
+    "last_attempt_at": "2026-11-29T11:41:31.668704+00:00",
+    "last_success_at": "2026-11-29T11:41:32.518617+00:00",
     "count": 15,
     "papers": [
+      {
+        "pmid": "43105081",
+        "title": "Federated Learning-Based Privacy-Preserving Healthcare Prediction Using Multimodal Transformer Networks.",
+        "journal": "Journal of the Royal Society of New Zealand",
+        "abstract": "The growing accessibility of multimodal healthcare data through electronic health records (EHRs), medical images, and physiological signals has opened up new possibilities for artificial intelligence (AI)-based clinical decision support systems. The use of centralized deep learning (DL) methods creates significant problems because they compromise patient privacy and data protection and fail to meet required compliance standards when sensitive medical information is exchanged between different healthcare facilities. The study introduces a federated multimodal transformer framework for privacy-preserving healthcare prediction using federated learning (FL) and modality-specific transformer encoders. The system uses modality-specific transformer encoders to obtain contextual information from three types of data sources, which include structured clinical/tabular data, chest X-ray images, and ECG signals. The modality-adaptive attention calibration (MAAC) system uses reliable data from different modalities to assess their current value. The hierarchical attention fusion (HAF) module creates a multimodal representation through its ability to handle both intramodal and intermodal relationships. The self-improved secant optimization algorithm enables fusion and classification layer optimization through its ability to create stable convergence patterns across different federated systems. The proposed framework achieves 99%-100% global accuracy, 96%-97% precision, 96% recall, 95%-96% F1-score, 97%-98% specificity, and an area under the curve (AUC) of 0.98, while also demonstrating faster convergence and reduced communication rounds during federated training. The results demonstrate that the proposed framework functions as an effective solution that scales up to handle privacy-preserving multimodal healthcare prediction needs within distributed clinical settings.",
+        "authors": [
+          "Jambukeshwar S Pujari",
+          "Chaitanya B Pednekar",
+          "Ajit B Patil"
+        ],
+        "published_on": "2026-11-28",
+        "doi": "10.1002/snz2.70094",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43105081/",
+        "doi_url": "https://doi.org/10.1002/snz2.70094"
+      },
       {
         "pmid": "42743799",
         "title": "MultiCardioFusionNet: A multimodal fusion model for predicting coronary heart disease integrating time-domain, frequency-domain, and clinical information.",
@@ -327,26 +345,6 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43018264/",
         "doi_url": "https://doi.org/10.1080/10255842.2026.2746753"
-      },
-      {
-        "pmid": "43101211",
-        "title": "Artificial Intelligence in Cardiovascular Disease: Current Applications, Methodological Challenges, and Clinical Translation.",
-        "journal": "Reviews in cardiovascular medicine",
-        "abstract": "Artificial intelligence (AI), including machine learning (ML) and deep learning (DL), is increasingly being investigated for cardiovascular diagnosis, risk stratification, and prognostic assessment, leveraging electrocardiography, cardiovascular imaging, electronic health records, wearable devices, and molecular data. This review summarizes current AI applications in ischemic heart disease, acute coronary syndromes, heart failure, arrhythmias, and structural cardiovascular disease, and critically examines the methodological requirements for clinical translation. Particular attention is given to model taxonomy, data leakage, overfitting, external validation, calibration, dataset shift, explainability, clinical utility, privacy, cybersecurity, and regulatory considerations. Current evidence shows that AI can identify clinically relevant patterns and may complement conventional cardiovascular assessment; however, high performance in retrospective or selected datasets does not necessarily translate into improved patient outcomes. Therefore, robust patient-level data separation, independent external and prospective validation, calibration assessment, workflow evaluation, and post-deployment monitoring are essential. Emerging multimodal, hybrid, and foundation-model approaches may further improve cardiovascular prediction, but their clinical value requires rigorous evaluation. Currently, AI should primarily be regarded as a complementary decision-support tool rather than a replacement for established diagnostic or prognostic standards.",
-        "authors": [
-          "Basheer Abdullah Marzoog",
-          "Daria Gognieva",
-          "Peter Chomakhidze",
-          "Philipp Kopylov"
-        ],
-        "published_on": "2026-11-27",
-        "doi": "10.31083/RCM54303",
-        "publication_types": [
-          "Journal Article",
-          "Review"
-        ],
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43101211/",
-        "doi_url": "https://doi.org/10.31083/RCM54303"
       }
     ],
     "error": null,
@@ -359,6 +357,6 @@
     "last_push_count": 0,
     "notified_paper_ids": []
   },
-  "next_refresh_at": "2026-11-29T04:37:03.785480+00:00",
+  "next_refresh_at": "2026-11-30T11:41:32.518617+00:00",
   "next_push_at": null
 }
