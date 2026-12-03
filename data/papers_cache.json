@@ -2,8 +2,8 @@
   "source": "PubMed",
   "status": "ready",
   "message": "Refresh complete.",
-  "last_attempt_at": "2026-12-01T23:35:56.815288+00:00",
-  "last_success_at": "2026-12-01T23:35:57.731726+00:00",
+  "last_attempt_at": "2026-12-03T20:55:24.312810+00:00",
+  "last_success_at": "2026-12-03T20:55:25.206045+00:00",
   "count": 15,
   "papers": [
     {
@@ -89,6 +89,70 @@
       ],
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42933187/",
       "doi_url": "https://doi.org/10.1016/j.cmpb.2026.109688"
+    },
+    {
+      "pmid": "43129956",
+      "title": "Scalogram-based explainable deep learning for classifying ischemia-related and conduction-related ECG patterns.",
+      "journal": "Biomolecules & biomedicine",
+      "abstract": "Ischemic heart disease (IHD) and left bundle branch block (LBBB) can produce overlapping electrocardiogram (ECG) patterns. This study compared time-frequency ECG representations with conventional features and raw ECG images for classification and characterized model behavior. We analyzed 10,788 samples from PTB-XL and CPSC-2018 using study-defined healthy control (HC), IHD, and LBBB groups. Thirty-two morphological, statistical, and frequency-based features were used to train six machine-learning models, while convolutional neural networks (CNNs) were trained using raw ECG images and continuous wavelet transform (CWT) scalograms. A held-out test set comprised 3,237 recordings from distinct PTB-XL participants. Model behavior was examined through single-lead evaluation and frequency-band perturbation; the latter included training and test samples and measured posterior-probability changes after masking frequency-associated image regions. The best scalogram-based models achieved 94% accuracy, compared with 84% for machine learning and 89% for the raw-ECG-image model. V5 and V6 were the highest-performing individual leads. Perturbation revealed greater posterior-probability changes after masking regions corresponding to approximately 1.5-3 and 5-10 Hz in HC and 18-33 Hz in LBBB, whereas IHD showed broader spectral sensitivity. Frequency-region effects were significant within each group (p < 0.001). Scalogram-based CNNs achieved superior performance in classifying the study-defined categories, minimizing cross-misclassification in distinguishing IHD from LBBB. Lead-wise and frequency-band analyses provided complementary quantitative information about model behavior. External and prospective validation is required to establish generalizability and clinical utility.",
+      "authors": [
+        "Serkan Uslu",
+        "Semir Ozdemir"
+      ],
+      "published_on": "2026-12-03",
+      "doi": "10.17305/bb.2026.15146",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43129956/",
+      "doi_url": "https://doi.org/10.17305/bb.2026.15146"
+    },
+    {
+      "pmid": "43128205",
+      "title": "Dual-mode tunable Gaussian organic electrochemical transistors enabling Gaussian attention and dendritic computation.",
+      "journal": "Materials horizons",
+      "abstract": "Gaussian functions are core computational primitives for probabilistic inference, attention, and dendritic integration in next-generation neuromorphic systems. However, hardware that can physically instantiate and quantitatively program Gaussian kernels in a single compact device-circuit framework remains challenging. In this work, we present Gaussian organic electrochemical transistors (OECTs) using poly(benzimidazobenzophenanthroline) (BBL), combining ion-electron coupled electrochemical gating with external circuit assistance to configure voltage-dependent and time-dependent Gaussian responses. These responses support dendritic nonlinear computation and temporal Gaussian attention. Leveraging this framework, we demonstrate a simulated spiking neural network (SNN) for electrocardiogram (ECG) analysis based on experimentally measured OECT parameters, achieving peak test accuracies of 97.2% in arrhythmia classification, rising to 98.5% with Gaussian-enhanced preprocessing (GEP), and 81.5% accuracy in obstructive sleep apnea (OSA) classification, each within 0.2-0.4 percentage points of the corresponding ideal-Gaussian model. This work showcases programmable Gaussian OECTs as a promising platform for neuromorphic computing, offering a bio-inspired, low-voltage approach to bridging artificial intelligence with biological information processing.",
+      "authors": [
+        "Lichao Peng",
+        "Sai Jiang",
+        "Jiandong Yan",
+        "Jinrui Sun",
+        "Chaoran Wu",
+        "Xingyu Chen",
+        "Ziyan Zhang",
+        "Sheng Li",
+        "Qijing Wang",
+        "Huafei Guo",
+        "Jianhua Qiu",
+        "Yun Li"
+      ],
+      "published_on": "2026-12-03",
+      "doi": "10.1039/d6mh01113f",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43128205/",
+      "doi_url": "https://doi.org/10.1039/d6mh01113f"
+    },
+    {
+      "pmid": "43122459",
+      "title": "Arrhythmia classification using an improved DySCA attention mechanism and multi-scale ResNet.",
+      "journal": "Technology and health care : official journal of the European Society for Engineering and Medicine",
+      "abstract": "BackgroundAccurate arrhythmia diagnosis is critical for cardiovascular care, yet current deep learning methods are hindered by insufficient accuracy, poor generalization, high parameter counts, and inadequate capture of multi-scale temporal features in ECG signals.ObjectiveThis study develops a comprehensive solution that jointly addresses data imbalance, multi-scale feature learning, and model efficiency to achieve robust and lightweight arrhythmia classification.MethodsWe fuse four publicly available ECG datasets (MIT-BIH, AHA, QT, CSE) with a self-collected dataset into a unified set of 100,658 ten-second segments, and propose a Boundary-aware Adaptive Synthetic Oversampling (BPASO) method to augment minority classes. A multi-scale ResNet with dense connections and a feature pyramid network (DenseFPN-ResNet) is designed, using 1 × 3, 1 × 5, and 1 × 7 convolutional kernels to extract local morphology at different resolutions. We further introduce a Dynamic Spatial-Channel Attention (DySCA) module with a learnable temperature parameter and GRU-based dynamic gating to recalibrate both channel and spatial importance. Finally, depthwise separable convolutions replace standard convolutions to reduce model size.ResultsThe proposed Dce-MSResNet achieves 99.60% overall accuracy, maintaining 99.32-99.41% across varied datasets. Minority-class recall reaches 98.05% (S) and 96.50% (V), with F1-scores of 93.05% and 97.74%, respectively. Parameters are reduced by 30.38% compared to the baseline, demonstrating a superior accuracy-efficiency trade-off.ConclusionBy synergistically integrating data augmentation, multi-scale feature extraction, dynamic attention, and lightweight design, our framework offers a highly accurate, robust, and efficient solution for arrhythmia classification, well-suited for wearable devices and automated clinical diagnosis.",
+      "authors": [
+        "Yanling Zhang",
+        "Pengge Lei",
+        "Liming Han",
+        "Weijing Nie",
+        "Ning Li"
+      ],
+      "published_on": "2026-12-02",
+      "doi": "10.1177/09287329261511195",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43122459/",
+      "doi_url": "https://doi.org/10.1177/09287329261511195"
     },
     {
       "pmid": "43056751",
@@ -268,64 +332,6 @@
       ],
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41631200/",
       "doi_url": "https://doi.org/10.1007/s13755-026-00432-3"
-    },
-    {
-      "pmid": "41287804",
-      "title": "A multimodal approach for cardiac signals classification using deep learning with explainable AI methods.",
-      "journal": "Health information science and systems",
-      "abstract": "Cardiovascular diseases remain a leading cause of mortality worldwide, necessitating accurate and timely diagnosis. Electrocardiogram (ECG) and phonocardiogram (PCG) signals provide complementary information about cardiac function, electrical and mechanical activity, respectively. In this study, we propose a multimodal deep learning framework that integrates ECG and PCG using a dual-branch CNN-BiLSTM-SE architecture with cross-modal attention. Our preprocessing pipeline includes wavelet denoising, adaptive filtering, and normalization, with parameters tuned for each dataset's noise profile. We evaluate the model on multiple datasets: MIT-BIH Arrhythmia (47 subjects), PTB Diagnostic ECG (290 subjects), PhysioNet PCG Challenge 2016 (3126 subjects), PhysioNet PCG Challenge 2022 (942 subjects), and a custom multimodal dataset (500 subjects). The model achieves an overall accuracy of 97.0%, F1-scores ranging from 94.3% to 98.1%, and AUC values above 0.982 for all classes, outperforming single-modality and existing multimodal methods. Explainable AI techniques (SHAP, Grad-CAM, Integrated Gradients) reveal that the model focuses on clinically relevant features such as irregular R-R intervals in atrial fibrillation and systolic murmurs in valvular disease. The proposed approach offers a feasible, interpretable, and accurate decision-support system for cardiac diagnosis.",
-      "authors": [
-        "Ali Mohammad Alqudah",
-        "Ausilah Alfraihat"
-      ],
-      "published_on": "2025-11-25",
-      "doi": "10.1007/s13755-025-00402-1",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41287804/",
-      "doi_url": "https://doi.org/10.1007/s13755-025-00402-1"
-    },
-    {
-      "pmid": "42887532",
-      "title": "KDM-Net: a large-kernel and Bi-Mamba integrated network for 12-lead atrial arrhythmia classification.",
-      "journal": "Physiological measurement",
-      "abstract": "Objective.Automatic recognition of atrial arrhythmias is important for early clinical screening and computer-aided diagnosis. Distinguishing atrial fibrillation from atrial flutter remains challenging because of their similar electrocardiographic manifestations and high risk of misclassification. This study aimed to develop an effective model for atrial arrhythmia classification with improved multi-lead feature utilization, long-range temporal modeling, and cross-patient generalization.Approach.We propose KDM-Net, which takes 12-lead electrocardiogram signals as input. The network employs a large-kernel K module to enhance the perception of waveform morphology and rhythm patterns, a D module to recalibrate and fuse multi-lead features, and a bidirectional Mamba-based M module to model long-range temporal dependencies. KDM-Net was evaluated on the combined CUSPH and PTB-XL dataset under an inter-patient protocol.Main results.In five-fold cross-validation, KDM-Net achieved an average accuracy and1-score of 96.04% and 89.21%, respectively. On the independent patient-level test set, the accuracy and1-score were 96.41% and 88.31%, respectively. On the CinC 2020 external test set, the model achieved an accuracy and1-score of 91.14% and 80.41%, respectively. KDM-Net outperformed several representative models in comparative experiments.Significance.KDM-Net effectively integrates multi-lead spatial information and long-range temporal dependencies, demonstrating strong recognition performance and promising cross-patient generalization. It provides an effective solution for the intelligent diagnosis of atrial arrhythmias.",
-      "authors": [
-        "Yinghao Sun",
-        "Mujun Zang",
-        "Tong Liu",
-        "Shusen Zhou",
-        "Chanjuan Liu",
-        "Qingjun Wang"
-      ],
-      "published_on": "2026-10-16",
-      "doi": "10.1088/1361-6579/aeb59f",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42887532/",
-      "doi_url": "https://doi.org/10.1088/1361-6579/aeb59f"
-    },
-    {
-      "pmid": "43077017",
-      "title": "MKP-ECG: A Knowledge-Enhanced Dual-Stream Network for Robust Arrhythmia Classification with Medical Prior-Guided Multi-Loss Optimization.",
-      "journal": "Interdisciplinary sciences, computational life sciences",
-      "abstract": "Accurate classification of cardiac arrhythmias from electrocardiogram (ECG) signals is essential for clinical decision-making, yet deep learning models often struggle with minority classes such as Fusion beats (F-type) owing to severe class imbalance and insufficient integration of domain knowledge. In this work, we propose Medical Knowledge Prior Network (MKP-ECG), a knowledge-enhanced dual-stream network for four-class arrhythmia classification (N, S, V, F) following the AAMI standard. The first stream employs a multi-scale CNN with residual connections and squeeze-and-excitation attention to learn data-driven representations from raw waveforms. The second stream, termed the Medical Prior Module, extracts a 34-dimensional clinical feature vector encoding morphology, rhythm, template matching, and rule-based indicators that mirror the reasoning process of cardiologists. The two streams are fused through explicit feature concatenation and a knowledge attention gate that dynamically modulates neural representations based on clinical evidence, and are jointly optimized by a composite loss function comprising two novel medical knowledge prior losses: a knowledge graph KL-divergence loss that aligns predictions with expert-defined electrophysiological priors and a clinical constraint loss that penalizes predictions contradicting established diagnostic criteria. Evaluated on the MIT-BIH Arrhythmia Database under the inter-patient DS1/DS2 paradigm with methodologically corrected data augmentation (waveform-only SMOTE with nearest-neighbor clinical feature copying and purity-weighted contrastive loss), MKP-ECG achieves 99.14% accuracy, 92.77% Macro-F1, and 76.98% F-class F1-score with perfect F-recall, representing a 51.7% relative improvement over the knowledge-free baseline. Independent evaluation on the INCART database, where the model is trained and tested entirely within INCART using the same architecture and hyperparameters without any dataset-specific tuning, provides encouraging evidence of architectural generalizability under a record-split protocol, achieving 99.71% accuracy and 87.43% F-class F1-score.",
-      "authors": [
-        "Tianjun Zhang",
-        "Lisong Diao",
-        "Qian Li",
-        "Hongxia Zhang",
-        "Qi Zhou"
-      ],
-      "published_on": "2026-11-24",
-      "doi": "10.1007/s12539-026-00892-x",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43077017/",
-      "doi_url": "https://doi.org/10.1007/s12539-026-00892-x"
     }
   ],
   "error": null,
