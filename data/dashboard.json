@@ -18,8 +18,8 @@
     "source": "PubMed",
     "status": "ready",
     "message": "Refresh complete.",
-    "last_attempt_at": "2026-12-07T12:55:25.658075+00:00",
-    "last_success_at": "2026-12-07T12:55:26.313127+00:00",
+    "last_attempt_at": "2026-12-08T14:04:23.221970+00:00",
+    "last_success_at": "2026-12-08T14:04:23.779296+00:00",
     "count": 15,
     "papers": [
       {
@@ -105,6 +105,23 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42933187/",
         "doi_url": "https://doi.org/10.1016/j.cmpb.2026.109688"
+      },
+      {
+        "pmid": "43148185",
+        "title": "A systematic investigation of frequency-domain supervision for deep-learning ECG denoising.",
+        "journal": "Biomedical physics & engineering express",
+        "abstract": "Deep-learning ECG denoisers are almost always trained with a time-domain mean-squared-error (MSE) objective, which does not represent the spectral characteristics of signal or noise. This study investigated whether an added frequency domain loss improves ECG denoising across architectures and databases. Nine architectures-a denoising autoencoder, standard and lightweight U-Nets, an attention U-Net, a bidirectional LSTM, a Transformer, and ResNet-18/50/101-together with FIR/IIR baselines, were trained on MIT-BIH and evaluated in-domain and, for generalisation, on PTB; a frequency-domain term based on the mean absolute error between clean and reconstructed magnitude spectra was added to the MSE loss via a scalar weight, characterised by a sweep on the strongest in-domain model and then applied unchanged to all nine architectures. Performance depended more on architectural design than on parameter count: a lightweight network matched architectures three orders of magnitude larger. The bidirectional LSTM and Transformer led in domain; every deep model lost several decibels out of domain. The best-performing weight among those tested was applied across all nine architectures with three training seeds: five architectures gained in domain, three were unchanged, and the Transformer regressed with one seed diverging; the bidirectional LSTM and lightweight U-Net showed gains on both databases. Localisation accuracy also dropped substantially across databases. Architectural choice, rather&#xD;than model size, is the more informative predictor of denoising performance within the scope of this study, and cross-database robustness rather than in-domain accuracy is the more pressing open problem. A lightly weighted frequency-domain loss offers a simple, architecture-agnostic improvement with a characterised weight response and a documented failure mode at high weights.",
+        "authors": [
+          "Saad Hamed",
+          "Sarmad F Ismael"
+        ],
+        "published_on": "2026-12-07",
+        "doi": "10.1088/2057-1976/aecad5",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43148185/",
+        "doi_url": "https://doi.org/10.1088/2057-1976/aecad5"
       },
       {
         "pmid": "43129956",
@@ -328,26 +345,6 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41706110/",
         "doi_url": "https://doi.org/10.1007/s00246-025-04118-7"
-      },
-      {
-        "pmid": "41631200",
-        "title": "Exploring the potential of large language models in healthcare: a focus on cardiovascular disease analysis.",
-        "journal": "Health information science and systems",
-        "abstract": "OBJECTIVE: With the rapid development of big data and artificial intelligence technologies, large language models (LLMs) are increasingly being applied across multiple fields. In the healthcare domain, efficient utilization of extensive patient data and medical records considerably enhances diagnostic accuracy and enables disease-risk prediction. This study aims to establish a research framework for evaluating the application of assessment models in structured and unstructured data, exploring the potential applications of LLMs in healthcare.\n\nMETHODS: This study proposes the HLLM-Potential Framework (Healthcare Large Language Model Potential Evaluation Framework), a comprehensive evaluation framework designed to assess the applicability and performance of LLMs in medical data analysis through comparative experiments with traditional models. Publicly available and standardized cardiovascular datasets were adopted, covering both structured and unstructured data. Existing LLMs were utilized through training and task-specific configuration on medical data to perform disease prediction and health-risk assessment. In addition, various LLMs were systematically compared with traditional machine-learning and deep-learning models to quantify the differences in their predictive performance.\n\nRESULTS: Existing LLMs can process structured and unstructured medical data and use them to predict diseases and evaluate health risks. For structured cardiovascular disease prediction tasks focusing on heart failure, all considered LLMs achieved accuracy and recall rates above 80%. Meanwhile, in unstructured cardiovascular data analysis for ECG image classification, the multimodal LLM Janus Pro 7B attained an overall accuracy rate of 85%.\n\nCONCLUSION: Compared with traditional machine learning and deep learning models, the considered LLMs exhibit stronger interactivity and generalization capabilities as well as less dependence on data quality and feature engineering. Overall, LLMs offer notable advantages, namely, high efficiency, high flexibility, and multimodal integration, for use in the healthcare field; thus, LLMs are expected to be widely applied in the medical and healthcare domains.\n\nSUPPLEMENTARY INFORMATION: The online version contains supplementary material available at 10.1007/s13755-026-00432-3.",
-        "authors": [
-          "Aihua Li",
-          "Xinran Bi",
-          "Sifan Chen",
-          "Juxiang Hu",
-          "Yong Shi"
-        ],
-        "published_on": "2026-02-03",
-        "doi": "10.1007/s13755-026-00432-3",
-        "publication_types": [
-          "Journal Article"
-        ],
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41631200/",
-        "doi_url": "https://doi.org/10.1007/s13755-026-00432-3"
       }
     ],
     "error": null,
@@ -360,6 +357,6 @@
     "last_push_count": 0,
     "notified_paper_ids": []
   },
-  "next_refresh_at": "2026-12-08T12:55:26.313127+00:00",
+  "next_refresh_at": "2026-12-09T14:04:23.779296+00:00",
   "next_push_at": null
 }
