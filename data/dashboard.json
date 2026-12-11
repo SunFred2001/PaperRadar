@@ -18,8 +18,8 @@
     "source": "PubMed",
     "status": "ready",
     "message": "Refresh complete.",
-    "last_attempt_at": "2026-12-10T03:58:47.656836+00:00",
-    "last_success_at": "2026-12-10T03:58:48.264474+00:00",
+    "last_attempt_at": "2026-12-11T10:01:20.607794+00:00",
+    "last_success_at": "2026-12-11T10:01:21.312168+00:00",
     "count": 15,
     "papers": [
       {
@@ -65,6 +65,23 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42933187/",
         "doi_url": "https://doi.org/10.1016/j.cmpb.2026.109688"
+      },
+      {
+        "pmid": "43165897",
+        "title": "Transfer learning based customized convolutional neural network with SqueezeNet for heart disease classification using ECG signal image.",
+        "journal": "Computer methods in biomechanics and biomedical engineering",
+        "abstract": "Heart disease remains the main cause of death. Worldwide, nearly one-third of all deaths were caused by heart-related conditions. Early detection of disease can reduce the death rate. Unfortunately, this disease cannot always be detected accurately. Recently, many approaches have utilized ECG signal images for heart disease detection and classification. However, these models have drawbacks like classification inaccuracies, higher computational cost, and higher computational time. For that reason, CTSNet (Customized Transfer Learning enabled CNN with Squeezenet) model-based heart disease classification is proposed in this work, which has four major stages, such as pre-processing, feature extraction, data augmentation, as well as classification. Initially, the electrocardiogram (ECG) signal image from the dataset is pre-processed via the Modified Median Filtering (M-MF) technique. From this pre-processed image, we have extracted the shape features, M-LGTP-based features, color features and statistical features. Then these features were augmented using a random sampling process, and these augmented images were subjected to a classification process. In the classification stage, the heart diseases were classified using the CTSNet model. This CTSNet model is the hybridization of Transfer Learning-based Customized CNN (CCNN-TL) and SqueezeNet models. During the classification, both models received augmented features as input and then the classification output (scores) from both classifiers were effectively fused by the Improved Fuzzy Rank-based Score Level Fusion (IFR-SLF) technique. The CTSNet model's effectiveness is proven by the experimental findings. Experimental results demonstrate that the proposed CTSNet achieves a high accuracy of 0.978, showing its effectiveness for ECG-based heart disease classification.",
+        "authors": [
+          "Sunkara Venkata Kishore Babu",
+          "Mukkoti Maruthi Venkata Chalapathi"
+        ],
+        "published_on": "2026-12-10",
+        "doi": "10.1080/10255842.2026.2773606",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43165897/",
+        "doi_url": "https://doi.org/10.1080/10255842.2026.2773606"
       },
       {
         "pmid": "43153695",
@@ -321,26 +338,6 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41706110/",
         "doi_url": "https://doi.org/10.1007/s00246-025-04118-7"
-      },
-      {
-        "pmid": "41631200",
-        "title": "Exploring the potential of large language models in healthcare: a focus on cardiovascular disease analysis.",
-        "journal": "Health information science and systems",
-        "abstract": "OBJECTIVE: With the rapid development of big data and artificial intelligence technologies, large language models (LLMs) are increasingly being applied across multiple fields. In the healthcare domain, efficient utilization of extensive patient data and medical records considerably enhances diagnostic accuracy and enables disease-risk prediction. This study aims to establish a research framework for evaluating the application of assessment models in structured and unstructured data, exploring the potential applications of LLMs in healthcare.\n\nMETHODS: This study proposes the HLLM-Potential Framework (Healthcare Large Language Model Potential Evaluation Framework), a comprehensive evaluation framework designed to assess the applicability and performance of LLMs in medical data analysis through comparative experiments with traditional models. Publicly available and standardized cardiovascular datasets were adopted, covering both structured and unstructured data. Existing LLMs were utilized through training and task-specific configuration on medical data to perform disease prediction and health-risk assessment. In addition, various LLMs were systematically compared with traditional machine-learning and deep-learning models to quantify the differences in their predictive performance.\n\nRESULTS: Existing LLMs can process structured and unstructured medical data and use them to predict diseases and evaluate health risks. For structured cardiovascular disease prediction tasks focusing on heart failure, all considered LLMs achieved accuracy and recall rates above 80%. Meanwhile, in unstructured cardiovascular data analysis for ECG image classification, the multimodal LLM Janus Pro 7B attained an overall accuracy rate of 85%.\n\nCONCLUSION: Compared with traditional machine learning and deep learning models, the considered LLMs exhibit stronger interactivity and generalization capabilities as well as less dependence on data quality and feature engineering. Overall, LLMs offer notable advantages, namely, high efficiency, high flexibility, and multimodal integration, for use in the healthcare field; thus, LLMs are expected to be widely applied in the medical and healthcare domains.\n\nSUPPLEMENTARY INFORMATION: The online version contains supplementary material available at 10.1007/s13755-026-00432-3.",
-        "authors": [
-          "Aihua Li",
-          "Xinran Bi",
-          "Sifan Chen",
-          "Juxiang Hu",
-          "Yong Shi"
-        ],
-        "published_on": "2026-02-03",
-        "doi": "10.1007/s13755-026-00432-3",
-        "publication_types": [
-          "Journal Article"
-        ],
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41631200/",
-        "doi_url": "https://doi.org/10.1007/s13755-026-00432-3"
       }
     ],
     "error": null,
@@ -353,6 +350,6 @@
     "last_push_count": 0,
     "notified_paper_ids": []
   },
-  "next_refresh_at": "2026-12-11T03:58:48.264474+00:00",
+  "next_refresh_at": "2026-12-12T10:01:21.312168+00:00",
   "next_push_at": null
 }
