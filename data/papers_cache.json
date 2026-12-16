@@ -2,8 +2,8 @@
   "source": "PubMed",
   "status": "ready",
   "message": "Refresh complete.",
-  "last_attempt_at": "2026-12-15T12:31:05.392925+00:00",
-  "last_success_at": "2026-12-15T12:31:06.162842+00:00",
+  "last_attempt_at": "2026-12-16T17:50:45.562519+00:00",
+  "last_success_at": "2026-12-16T17:50:45.912547+00:00",
   "count": 15,
   "papers": [
     {
@@ -49,6 +49,44 @@
       ],
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42933187/",
       "doi_url": "https://doi.org/10.1016/j.cmpb.2026.109688"
+    },
+    {
+      "pmid": "42784719",
+      "title": "Artificial intelligence-enabled detection of left ventricular hypertrophy using a single-lead electrocardiogram: a pilot study for wearable-based screening.",
+      "journal": "Proceedings (Baylor University. Medical Center)",
+      "abstract": "BACKGROUND: Left ventricular hypertrophy (LVH) is an independent predictor of cardiovascular morbidity and mortality. Single-lead electrocardiogram (ECG) tracings from consumer wearable devices may enable scalable screening for LVH where standard 12-lead ECG acquisition is not feasible.\n\nMETHODS: We developed a transformer-based deep learning model to detect LVH using single-lead ECG (lead I) combined with demographic variables and benchmarked performance against a 12-lead ECG model within the same framework. The PTB-XL dataset (21,837 cardiologist-annotated ECGs from 18,885 patients) was used. Models were trained on (a) lead I only, (b) lead I plus demographics (age, sex, body mass index), and (c) 12-lead plus demographics. Classification thresholds were selected to achieve ≥90% specificity consistent with a rule-in screening paradigm.\n\nRESULTS: The lead I-only model achieved an area under the curve (AUC) of 0.874 ± 0.062 (sensitivity 69.1% ± 18.9%, specificity 90.1% ± 0.1%). Incorporation of demographic variables improved performance to AUC 0.928 ± 0.017 (sensitivity 84.7% ± 4.2%, specificity 90.6% ± 0.7%). The 12-lead model with demographics achieved AUC 0.939 ± 0.007 (sensitivity 85.9% ± 2.0%, specificity 90.1% ± 0.1%).\n\nCONCLUSIONS: Single-lead ECG combined with demographic variables enables detection of electrocardiographic LVH with performance approaching that of 12-lead ECG models, supporting the feasibility of wearable-based screening pending validation against imaging-confirmed LVH.",
+      "authors": [
+        "Shahana Nandy",
+        "Sneha Nandy",
+        "Siddhartha Dalal"
+      ],
+      "published_on": "2026-09-24",
+      "doi": "10.1080/08998280.2026.2735142",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42784719/",
+      "doi_url": "https://doi.org/10.1080/08998280.2026.2735142"
+    },
+    {
+      "pmid": "43192012",
+      "title": "TEMPO: Order-Aware Temporal Memory and Progressive Multi-scale Fusion for Medical Time Series Classification.",
+      "journal": "IEEE journal of biomedical and health informatics",
+      "abstract": "Accurate classification of medical time series (MedTS) such as electroencephalography (EEG) and electrocardiography (ECG) is crucial for clinical diagnosis, but current deep learning methods are limited. Specifically, Transformer-based models typically rely on static positional encodings or positional biases to represent temporal order, which may provide limited capability for modeling evolving temporal dependencies in medical time series (e.g., the P-QRS-T cycle) and often aggregate multi-scale patterns without explicitly imposing a structured local-to-global integration hierarchy. To address these gaps, we propose TEMPO, a dual-path architecture built on Order-Aware Temporal Memory and Progressive Multi-scale Fusion. Our approach incorporates three core innovations: a Temporal Memory Path that employs a single-pass Patch-LSTM to capture long-range dependencies and generate reusable context; a Hybrid Cross-Attention mechanism that separates content representation learning from recurrent temporal-context modeling by enabling an evolving content query to interact with a stable, reusable temporal memory representation (keys/values); and a Progressive Multi-scale Fusion strategy that hierarchically integrates transient features with global rhythms through a structured fine-to-coarse process. On four clinical benchmarks (APAVA, ADFTD for EEG; PTB, PTB-XL for ECG), TEMPO achieves competitive performance across four EEG and ECG benchmarks, achieving the highest average Macro-F1 performance while maintaining strong AUROC and AUPRC results compared with existing approaches. It also shows greater robustness, with an average 54.5% reduction in seed-wise standard deviation compared with Medformer. These results demonstrate that integrating recurrent temporal context with structured multi-scale interaction provides an effective framework for MedTS analysis.",
+      "authors": [
+        "Guozhi Zhang",
+        "Lishi Zhang",
+        "Huifang Ma",
+        "Zixuan Liu",
+        "Yabin Li"
+      ],
+      "published_on": "2026-12-15",
+      "doi": "10.1109/JBHI.2026.3762670",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43192012/",
+      "doi_url": "https://doi.org/10.1109/JBHI.2026.3762670"
     },
     {
       "pmid": "43148185",
@@ -226,6 +264,41 @@
       "doi_url": "https://doi.org/10.1177/09287329261511195"
     },
     {
+      "pmid": "43196495",
+      "title": "Artificial Intelligence-Enabled Electrocardiography Predicts Early Mortality in Patients With Acute Myeloid Leukemia.",
+      "journal": "JACC. CardioOncology",
+      "abstract": "BACKGROUND: Clinical outcomes of newly diagnosed acute myeloid leukemia (AML) are highly heterogeneous, highlighting the need for accurate risk stratification at initial diagnosis. Although long-term mortality is largely driven by genomic profiles, the determinants of early mortality remain poorly characterized. Artificial intelligence-enabled electrocardiography (AI-ECG) has emerged as a promising prognostic tool for cardiovascular risk and may also reflect systemic physiological conditions, but its role in predicting early mortality in AML has not been well established.\n\nOBJECTIVES: The purpose of this study was to evaluate the utility of an AI-ECG model in predicting early mortality among patients with newly diagnosed AML.\n\nMETHODS: A transformer-based AI-ECG model was developed using 341,151 publicly available electrocardiograms. The model was then tested in a cohort of patients with AML treated at a tertiary medical center (n = 478). Early mortality was defined as death within 30 days of diagnosis. Model performance was assessed using the area under the receiver-operating characteristic curve (AUC) and area under the precision-recall curve (AUPRC) and compared with that of conventional clinical risk factors.\n\nRESULTS: The median age of the AML patient cohort was 62.6 years (Q1-Q3: 50.5-72.3 years) and 56.3% of patients were men. The 30-day mortality was 11.5%. The AI-ECG model predicted early mortality from a single baseline ECG with an AUC of 0.78 (95% CI: 0.71-0.84) and an AUPRC of 0.35 (95% CI: 0.25-0.50). The discrimination of the AI-ECG model was greater than that of age and the Charlson Comorbidity Index and comparable to that of the Hematopoietic Cell Transplantation-specific Comorbidity Index composite model. Using the median AI-ECG score as the threshold, the model achieved a sensitivity of 83.6%, specificity of 54.4%, positive predictive value of 19.2%, negative predictive value of 96.2% and an F1 score of 0.313. Patients classified as high-risk by AI-ECG had a significantly higher hazard of early mortality (HR: 4.38; 95% CI: 2.02-9.54: P < 0.001) than those in the low-risk group after adjustment for clinical risk factors. The prognostic performance of the AI-ECG model was validated in an independent external cohort, where higher AI-ECG risk was significantly associated with increased early mortality (P < 0.001). Electrophysiological features such as low QRS voltage and left anterior fascicular block were more frequently observed in high-risk patients.\n\nCONCLUSIONS: AI-ECG stratifies the risk of early mortality in patients with newly diagnosed AML. Incorporating AI-ECG into clinical risk assessment at diagnosis may help refine risk-adapted management strategies.",
+      "authors": [
+        "Yu-Chung Hsiao",
+        "Kuo-Hsuan Hung",
+        "Li-Tan Yang",
+        "Tsung-Yu Ko",
+        "Jih Chang Yu",
+        "Chu-Yi Chan",
+        "Hsiao-Wen Kao",
+        "Yu Tsao",
+        "Kai-Chung Liu",
+        "Kuan-Chen Wang",
+        "Mao-Shin Lin",
+        "Lian-Yu Lin",
+        "Hsien-Li Kao",
+        "Xavier Cheng-Hong Tsai",
+        "Hsin-An Hou",
+        "Hwei-Fang Tien",
+        "Wen-Chien Chou",
+        "Chi-Yuan Yao",
+        "Kai-Chien Yang",
+        "Chau-Chung Wu"
+      ],
+      "published_on": "2026-12-16",
+      "doi": "10.1016/j.jaccao.2026.09.014",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43196495/",
+      "doi_url": "https://doi.org/10.1016/j.jaccao.2026.09.014"
+    },
+    {
       "pmid": "43056751",
       "title": "MRAST-Net: a lightweight multi-receptive-field residual temporal network for 12-lead ECG classification.",
       "journal": "Biomedical physics & engineering express",
@@ -267,79 +340,6 @@
       ],
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42911538/",
       "doi_url": "https://doi.org/10.1007/s13246-026-01821-4"
-    },
-    {
-      "pmid": "42876871",
-      "title": "Language-supervised electrocardiogram interpretation with vision transformer.",
-      "journal": "Health information science and systems",
-      "abstract": "PURPOSE: Most artificial intelligence models for electrocardiogram (ECG) interpretation rely on task-specific supervised learning, requiring dedicated labeled datasets for each diagnostic task and limiting scalability across diverse cardiac conditions. This study investigated whether vision-language learning from paired ECG recordings and summary reports could enable transferable ECG representations without task-specific supervised training.\n\nMETHODS: We developed ECG-VLM, a contrastive vision-language model consisting of a Transformer-based image encoder and a text encoder, trained on 800,034 paired 10-s ECG recordings and summary reports from the MIMIC-IV-ECG database. Cardiac condition detection was performed using natural-language prompts without condition-specific retraining or fine-tuning. Performance was evaluated on an internal test set and externally validated using the LSAS-ECG dataset (45,151 recordings) across 14 cardiac conditions, together with retrieval and subgroup analysis.\n\nRESULTS: ECG-VLM achieved diagnostic performance across 14 cardiac conditions, with AUROC ranging from 0.679 to 0.981 on the internal test set and from 0.691 to 0.991 on external validation. Performance was strongest for rhythm abnormalities (mean AUROC 0.948 internally and 0.921 externally) and lower for morphological conditions. Compared with the previously reported signal-based ECG-CLIP framework, ECG-VLM achieved comparable performance for rhythm abnormalities while improving AUPRC for several morphological conditions. Performance remained broadly consistent across external validation and demographic and clinical subgroups.\n\nCONCLUSION: These findings demonstrate the feasibility of vision-language supervision from paired ECG recordings and summary reports for learning transferable ECG representations without task-specific supervised training. This framework provides a basis for future extension of vision-language learning to ECG images encountered in routine clinical practice.\n\nSUPPLEMENTARY INFORMATION: The online version contains supplementary material available at https://doi.org/10.1007/s13755-026-00482-7.",
-      "authors": [
-        "Xue Zhou",
-        "Tianhui Li",
-        "Keijiro Nakamura",
-        "Hiromasa Hayama",
-        "Shing-Hong Liu",
-        "Tetsuo Sasano",
-        "Wenxi Chen",
-        "Xin Zhu"
-      ],
-      "published_on": "2026-10-15",
-      "doi": "10.1007/s13755-026-00482-7",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42876871/",
-      "doi_url": "https://doi.org/10.1007/s13755-026-00482-7"
-    },
-    {
-      "pmid": "42703253",
-      "title": "Memristor-based echo state network for ECG classification: optimizing accuracy and efficiency with different architectures.",
-      "journal": "Cognitive neurodynamics",
-      "abstract": "Electrocardiogram (ECG) signal classification is a crucial task in automated cardiac monitoring and early disease detection. Conventional machine learning and deep learning methods often face challenges related to high computational costs, large data requirements and difficulty in handling real-time ECG analysis. In this work, we have proposed three memristor-based echo state network (MESN) models for ECG classification: (1) MESN, (2) Parallel MESNs (PMESN) with a classifier and (3) Attention-enhanced MESN (AMESN), where all three models employ artificial neural network (ANN) as a readout layer. These models leverage the property of an ESN to transform ECG signals into high-dimensional representations, thereby enhancing classification performance. The proposed models were evaluated on different benchmark ECG datasets: ECG200, ECG5000, ECGFiveDays, NonInvasiveFetalECGThorax1, NonInvasiveFetalECGThorax2, and TwoLeadECG. The results demonstrate that AMESN achieves the highest precision, recall, F1-score and overall accuracy particularly excelling in datasets with high intra-class variability. Whereas, PMESN improves robustness by leveraging multiple reservoir layers, while MESN provides a strong baseline with computational efficiency. These models are also compared with other state-of-the-art models and the analysis shows that AMESN achieves 1.92-13.39% higher accuracy, demonstrating superior performance. These findings highlight the potential of ESN as a lightweight yet powerful approach for ECG classification, making it suitable for integration into wearable and IoT-based healthcare systems.",
-      "authors": [
-        "Md Shabaz Ansari",
-        "Sandeep Soni",
-        "Hemkant Nehete",
-        "Priyansha Kaurav"
-      ],
-      "published_on": "2026-09-07",
-      "doi": "10.1007/s11571-026-10537-w",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42703253/",
-      "doi_url": "https://doi.org/10.1007/s11571-026-10537-w"
-    },
-    {
-      "pmid": "42668095",
-      "title": "AI-based multimodal analysis of ECG and clinical data for evaluation for competitive sports participation: The VALETUDO trial.",
-      "journal": "International journal of cardiology",
-      "abstract": "AIMS: Pre-participation cardiovascular screening (PPS) is essential for preventing SCD in athletes, yet ECG interpretation requires expertise and remains resource-intensive. We aimed to evaluate the feasibility and diagnostic performance of a deep learning (DL) model for analysis of clinical data and resting 12‑lead ECG obtained during routine PPS in competitive athletes.\n\nMETHODS: In this prospective single center observational study, competitive athletes aged 18 to 60 years and undergoing routine PPS were enrolled. PPS included medical history, physical examination, resting and exercise ECG. Athletes were classified as fit or not fit for competitive sports according to clinical evaluation. Resting ECG and clinical variables were analyzed using a multimodal DL architecture. Model performance was assessed using stratified 10-fold cross-validation against PPS clinical classification.\n\nRESULTS: A total of 526 athletes were enrolled (72% male, median age of 27 years (IQR: 20-41); 166 (32%) had a negative PPS result. The test setting (10-fold cross-validation), the model achieved moderate discrimination with an accuracy of 0.64 ± 0.08, SE 0.68 ± 0.15, SP 0.61 ± 0.17, F1-score 0.72 ± 0.1, PPV 0.80 ± 0.07, NPV 0.48 ± 0.12, AUC 0.72(0.66-0.78). Training performances reached accuracy of 0.70 ± 0.06, SE 0.73 ± 0.12, SP 0.67 ± 0.14, F1-score 0.77 ± 0.07, AUC 0.79 (0.74-0.83).\n\nCONCLUSION: Automated DL-based analysis of 12‑lead ECG during PPS is feasible and showed encouraging diagnostic performance in competitive athletes. Although wider experience and external validation is required, AI-assisted multimodal ECG interpretation may represent a useful adjunct to physician assessment for cardiovascular risk stratification in sport screening programs.",
-      "authors": [
-        "Davide Marchetti",
-        "Marion Taconné",
-        "Edoardo Conte",
-        "Francesca Quaglia",
-        "Andrea Provera",
-        "Michele Gallazzi",
-        "Pasquale Paolisso",
-        "Melotti Eleonora",
-        "Matteo Schillaci",
-        "Antonio Bartorelli",
-        "Valentina Corino",
-        "Pietro Cerveri",
-        "Paolo Zeppilli",
-        "Luca Mainardi",
-        "Daniele Andreini"
-      ],
-      "published_on": "2026-08-29",
-      "doi": "10.1016/j.ijcard.2026.134744",
-      "publication_types": [
-        "Journal Article",
-        "Observational Study"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42668095/",
-      "doi_url": "https://doi.org/10.1016/j.ijcard.2026.134744"
     }
   ],
   "error": null,
