@@ -18,8 +18,8 @@
     "source": "PubMed",
     "status": "ready",
     "message": "Refresh complete.",
-    "last_attempt_at": "2026-12-17T18:15:34.236908+00:00",
-    "last_success_at": "2026-12-17T18:15:34.899709+00:00",
+    "last_attempt_at": "2026-12-18T19:34:56.795059+00:00",
+    "last_success_at": "2026-12-18T19:34:57.213776+00:00",
     "count": 15,
     "papers": [
       {
@@ -83,6 +83,40 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42784719/",
         "doi_url": "https://doi.org/10.1080/08998280.2026.2735142"
+      },
+      {
+        "pmid": "43208899",
+        "title": "Implementation and evaluation of a topological data analysis pipeline for ECG geometric visualization and feature extraction.",
+        "journal": "Technology and health care : official journal of the European Society for Engineering and Medicine",
+        "abstract": "BackgroundTopological data analysis (TDA) may capture beat-to-beat ECG geometry complementary to amplitude-based deep learning, but its target-specific contribution remains unclear.ObjectiveTo implement and evaluate a lightweight TDA pipeline for ECG visualization and determine whether topological features improve multi-label classification when fused with a 1D-CNN.MethodsVietoris-Rips persistent homology was applied to R-peak-segmented 12-lead ECGs from PTB-XL version 1.0.3, producing two-dimensional Holistic Crocker Stacks. Eligible records (n = 20,963) were split using recommended folds for training, validation, and testing. Performance was assessed using bootstrap confidence intervals, paired DeLong tests with Holm adjustment, five random seeds, and ablation analyses.ResultsOn the test fold, fusion achieved a micro-AUC of 0.8852 (95% CI 0.8763-0.8937), compared with 0.8846 (0.8755-0.8935) for the 1D-CNN (difference 0.0007; P = 0.745). Fusion improved Atrial Fibrillation AUC from 0.7991 to 0.8316 (Holm-adjusted P = 0.022), whereas four morphology targets were unchanged or marginally lower. The AFIB gain was positive across all five seeds (0.0282 ± 0.0158; P = 0.016). A deeper ResNet1d achieved an AFIB AUC of 0.9765 without topological input.ConclusionTopological features provide complementary rhythm-related information to a lightweight convolutional encoder, but not an overall micro-AUC improvement. The Holistic Crocker Stack is a partially interpretable feature representation rather than an explanation of classifier decisions.",
+        "authors": [
+          "Zekai Yu",
+          "Feiwei Qin"
+        ],
+        "published_on": "2026-12-18",
+        "doi": "10.1177/09287329261515809",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43208899/",
+        "doi_url": "https://doi.org/10.1177/09287329261515809"
+      },
+      {
+        "pmid": "43153695",
+        "title": "Record-level performance and on-device evaluation of an INT8 CNN for single-lead atrial fibrillation classification.",
+        "journal": "Medical engineering & physics",
+        "abstract": "Single-lead ECG classifiers intended for microcontrollers require record-level performance assessment and direct measurement of on-device execution. We evaluated a compact CNN trained on PhysioNet/CinC2017 and deployed on an STM32F407ZGT6. In the 825-record primary test (76 atrial fibrillation-positive; 9828 windows), INT8 AP was 0.5822 versus 0.5903 for matched FP32 (ΔAP, -0.0081; 95% paired-record bootstrap CI, -0.0216 to 0.0041). The single-seed noninferiority comparison was inconclusive. At the development threshold, sensitivity and specificity were 64.5% and 92.8%. In exploratory comparisons, a PC-onlyR-Rcomparator achieved AP 0.7758 versus 0.5822 on the primary test and 0.5810 versus 0.1837 on 8045 Chapman-Shaoxing records, without tuning on either cohort. Original C and CMSIS-NN 3.1.0 mean preprocessing-plus-inference latencies were 446.6 and 147.8 ms, respectively, within the offline 2.5 s update interval.",
+        "authors": [
+          "Yahui Huang"
+        ],
+        "published_on": "2026-12-09",
+        "doi": "10.1088/1873-4030/aecb75",
+        "publication_types": [
+          "Journal Article",
+          "Evaluation Study"
+        ],
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43153695/",
+        "doi_url": "https://doi.org/10.1088/1873-4030/aecb75"
       },
       {
         "pmid": "43192012",
@@ -181,22 +215,6 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43165897/",
         "doi_url": "https://doi.org/10.1080/10255842.2026.2773606"
-      },
-      {
-        "pmid": "43153695",
-        "title": "Record-Level Performance and On-Device Evaluation of an INT8 CNN for Single-Lead Atrial Fibrillation Classification.",
-        "journal": "Medical engineering & physics",
-        "abstract": "Single-lead ECG classifiers intended for microcontrollers require record-level performance assessment and direct measurement of on-device execution. We evaluated a compact CNN trained on PhysioNet/CinC2017 and deployed on an STM32F407ZGT6. In the 825-record primary test (76 AF-positive; 9,828 windows), INT8 AP was 0.5822 versus 0.5903 for matched FP32 (ΔAP, -0.0081; 95% paired-record bootstrap CI, -0.0216 to 0.0041). The single-seed noninferiority comparison was inconclusive. At the development threshold, sensitivity and specificity were 64.5% and 92.8%. In exploratory comparisons, a PC-only R-R comparator achieved AP 0.7758 versus 0.5822 on the primary test and 0.5810 versus 0.1837 on 8,045 Chapman-Shaoxing records, without tuning on either cohort. Original C and CMSIS-NN 3.1.0 mean preprocessing-plus-inference latencies were 446.6 and 147.8 ms, respectively, within the offline 2.5-s update interval.",
-        "authors": [
-          "Yahui Huang"
-        ],
-        "published_on": "2026-12-09",
-        "doi": "10.1088/1873-4030/aecb75",
-        "publication_types": [
-          "Journal Article"
-        ],
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43153695/",
-        "doi_url": "https://doi.org/10.1088/1873-4030/aecb75"
       },
       {
         "pmid": "43177315",
@@ -334,28 +352,6 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43056751/",
         "doi_url": "https://doi.org/10.1088/2057-1976/aec456"
-      },
-      {
-        "pmid": "42911538",
-        "title": "A lightweight progressive residual convolutional network for interpretable arrhythmia classification.",
-        "journal": "Physical and engineering sciences in medicine",
-        "abstract": "Arrhythmia poses a serious threat to human health, necessitating research into automated diagnostic methods. Although advances have been made in arrhythmia classification using deep learning, existing models often suffer from high computational cost and poor interpretability, limiting their clinical applicability. To this end, this paper proposes a lightweight progressive residual convolutional attention network (DResCA). Through the synergistic design of stage-adaptive downsampling and channel attention, this network reduces parameter redundancy while enhancing deep ECG feature extraction. To enhance clinical interpretability, template matching and attention visualization are employed to reveal the key ECG regions underlying the model's diagnoses. Five-class classification experiments on the MIT-BIH Arrhythmia Database demonstrate that the model achieves 98.35% accuracy and 97.99% macro-F1 score while maintaining fewer parameters than mainstream deep learning models. These characteristics provide a practical technical pathway for real-time arrhythmia detection on wearable edge computing devices.",
-        "authors": [
-          "Xiangkui Wan",
-          "Hongliang Chen",
-          "Da Lei",
-          "Jiabei Tao",
-          "Yuechen Pan",
-          "Jieqiang Luo",
-          "Yunfan Chen"
-        ],
-        "published_on": "2026-10-23",
-        "doi": "10.1007/s13246-026-01821-4",
-        "publication_types": [
-          "Journal Article"
-        ],
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42911538/",
-        "doi_url": "https://doi.org/10.1007/s13246-026-01821-4"
       }
     ],
     "error": null,
@@ -368,6 +364,6 @@
     "last_push_count": 0,
     "notified_paper_ids": []
   },
-  "next_refresh_at": "2026-12-18T18:15:34.899709+00:00",
+  "next_refresh_at": "2026-12-19T19:34:57.213776+00:00",
   "next_push_at": null
 }
