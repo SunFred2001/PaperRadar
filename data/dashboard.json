@@ -18,8 +18,8 @@
     "source": "PubMed",
     "status": "ready",
     "message": "Refresh complete.",
-    "last_attempt_at": "2026-12-18T19:34:56.795059+00:00",
-    "last_success_at": "2026-12-18T19:34:57.213776+00:00",
+    "last_attempt_at": "2026-12-19T19:37:47.887747+00:00",
+    "last_success_at": "2026-12-19T19:37:48.373887+00:00",
     "count": 15,
     "papers": [
       {
@@ -83,6 +83,28 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42784719/",
         "doi_url": "https://doi.org/10.1080/08998280.2026.2735142"
+      },
+      {
+        "pmid": "43210818",
+        "title": "An ECG signal denoising method based on AAFW-BW conditional generative adversarial network.",
+        "journal": "PloS one",
+        "abstract": "Electrocardiogram (ECG) signals are susceptible to various types of noise contamination during acquisition, which impairs diagnostic accuracy. Traditional denoising methods struggle to handle complex time-varying noise, while existing deep learning approaches still have shortcomings in generalizing to real-world noise. To address these issues, this paper proposes a U-Net-based conditional Generative Adversarial Network (cGAN) model conditioned on Asymmetric Amplitude-Frequency Weighting Baseline Wander (AAFW-BW) noise. The model enhances the realism of training data through an innovative AAFW-BW dynamic noise generation strategy, which combines Beta distribution for amplitude randomization and weighted random walk for frequency simulation. A U-Net architecture is adopted as the generator, and adversarial loss is fused with L1 reconstruction loss to optimize signal reconstruction. Additionally, this paper designs a wearable ECG monitoring device based on STM32F411RCT6 and ADS1298 chips to verify the denoising effect. Experimental results show that compared with traditional filtering methods and CNN models, the proposed model exhibits superior denoising performance under different noise levels. The Root Mean Square Error (RMSE) is reduced to 0.029773(0.074374 for traditional filtering and 0.069258 for CNN models), and the Signal-to-Noise Ratio improvement (SNRimp) reaches 13.29 dB. These results indicate that the model can effectively remove composite ECG noise while preserving key waveform features, demonstrating potential for future clinical deployment pending larger-scale validation.",
+        "authors": [
+          "Yu Zheng",
+          "Ao Han",
+          "Ruolin Yang",
+          "Dongying Wang",
+          "Chenyang Wang",
+          "Xiaoli Zhang",
+          "Xuebin Cao"
+        ],
+        "published_on": "2026-12-18",
+        "doi": "10.1371/journal.pone.0364306",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43210818/",
+        "doi_url": "https://doi.org/10.1371/journal.pone.0364306"
       },
       {
         "pmid": "43208899",
@@ -331,27 +353,6 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43196495/",
         "doi_url": "https://doi.org/10.1016/j.jaccao.2026.09.014"
-      },
-      {
-        "pmid": "43056751",
-        "title": "MRAST-Net: a lightweight multi-receptive-field residual temporal network for 12-lead ECG classification.",
-        "journal": "Biomedical physics & engineering express",
-        "abstract": "Electrocardiogram (ECG) signals play an important role in cardiovascular disease screening, clinical monitoring, and remote healthcare. However, existing high-performing ECG classification methods usually rely on complex deep learning architectures, which often involve a large number of parameters, high computational cost, and limited deployability in resource-constrained scenarios. To balance classification performance and lightweight deployment, this paper proposes MRAST-Net, a lightweight multi-receptive-field residual temporal network for 12-lead ECG classification. The proposed model first employs a lead mixing layer to enable cross-lead information interaction. It then uses a lightweight multi-scale residual depthwise convolution module to extract local waveform morphology features under different receptive fields, while an efficient channel attention mechanism is introduced to enhance informative channel responses. On this basis, a temporal convolutional network is further incorporated to model long-range dynamic dependencies, and attentive statistics pooling is used to aggregate global statistical features for final multi-label classification. Experiments on two public 12-lead ECG datasets, PTB-XL and CPSC-2018, show that the proposed model achieves AUC scores of%,%, and%, and ACC scores of%,%, and% on the 5-superclass, 23-subclass, and 44-diagnostic-class tasks of PTB-XL, respectively. On CPSC-2018, MRAST-Net achieves an AUC of% and an ACC of% undernested cross-validation. These results demonstrate that MRAST-Net achieves competitive classification performance while maintaining a low parameter scale, indicating its potential for deployment in resource-constrained scenarios such as portable monitoring devices, real-time assisted diagnosis, and primary healthcare.",
-        "authors": [
-          "Mingliang Wang",
-          "Mujun Zang",
-          "Tong Liu",
-          "Shusen Zhou",
-          "Chanjuan Liu",
-          "Qingjun Wang"
-        ],
-        "published_on": "2026-11-19",
-        "doi": "10.1088/2057-1976/aec456",
-        "publication_types": [
-          "Journal Article"
-        ],
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43056751/",
-        "doi_url": "https://doi.org/10.1088/2057-1976/aec456"
       }
     ],
     "error": null,
@@ -364,6 +365,6 @@
     "last_push_count": 0,
     "notified_paper_ids": []
   },
-  "next_refresh_at": "2026-12-19T19:34:57.213776+00:00",
+  "next_refresh_at": "2026-12-20T19:37:48.373887+00:00",
   "next_push_at": null
 }
