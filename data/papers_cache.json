@@ -2,8 +2,8 @@
   "source": "PubMed",
   "status": "ready",
   "message": "Refresh complete.",
-  "last_attempt_at": "2026-12-20T23:12:42.401522+00:00",
-  "last_success_at": "2026-12-20T23:12:42.955474+00:00",
+  "last_attempt_at": "2026-12-22T03:08:30.459690+00:00",
+  "last_success_at": "2026-12-22T03:08:30.877711+00:00",
   "count": 15,
   "papers": [
     {
@@ -67,6 +67,36 @@
       ],
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42784719/",
       "doi_url": "https://doi.org/10.1080/08998280.2026.2735142"
+    },
+    {
+      "pmid": "42592862",
+      "title": "Development and external validation of an AI-ECG algorithm for estimating elevated serum NT-proBNP levels.",
+      "journal": "European heart journal. Quality of care & clinical outcomes",
+      "abstract": "AIMS: N-terminal pro-B-type natriuretic peptide (NT-proBNP) is a cornerstone biomarker for the diagnosis and management of heart failure, but its use may be limited by the need for blood testing and laboratory infrastructure. Artificial intelligence (AI) applied to electrocardiograms (ECGs) may offer a widely accessible, non-invasive approach to estimate NT-proBNP levels.\n\nMETHODS AND RESULTS: We developed a convolutional neural network incorporating residual and attention-based layers to estimate NT-proBNP levels from standard 12-lead ECGs. The model was trained using 84 895 ECG-NT-proBNP pairs from 40 762 adult patients; 8545 patients were held out for internal validation. The model generated a nine-level ECG-BNP score. External validation was conducted in 679 patients at two tertiary cardiovascular centres. Discrimination for prespecified thresholds (>250, >500, >1000 pg/mL) was assessed by area under the receiver operating characteristic curve (AUROC) with 95% confidence intervals (CIs); calibration and threshold-specific sensitivity, specificity, and PPV/NPV were evaluated. In internal validation, the AI-ECG score showed a strong correlation with measured NT-proBNP levels (Spearman ρ = 0.85, P < 0.001) and high discrimination across thresholds (AUROC > 0.92). In external validation, the model achieved AUROCs of 0.866 (95% CI 0.838-0.894) for >250 pg/mL, 0.882 (95% CI 0.857-0.907) for >500 pg/mL, and 0.885 (95% CI 0.859-0.914) for >1000 pg/mL. Performance was consistent across key clinical subgroups.\n\nCONCLUSION: An AI-enabled ECG model can identify patients with elevated NT-proBNP levels with good accuracy in both internal and external validation cohorts. This approach may help identify patients who should undergo confirmatory NT-proBNP testing, particularly when biomarker testing is delayed, unavailable, or not routinely performed. Prospective studies are warranted to define whether this strategy provides incremental clinical value and can be integrated into clinical pathways.",
+      "authors": [
+        "Ciro Indolfi",
+        "Carmen Spaccarotella",
+        "Alberto Polimeni",
+        "Domenico Simone Castiello",
+        "Giovanni Esposito",
+        "Antonio Curcio",
+        "Adriana Gravina",
+        "Nicola Leone",
+        "Joonghee Kim",
+        "Federico Garoia",
+        "Gianfranco Sinagra",
+        "Thomas F Lüscher",
+        "Youngjin Cho"
+      ],
+      "published_on": "2026-08-13",
+      "doi": "10.1093/ehjqcco/qcag128",
+      "publication_types": [
+        "Journal Article",
+        "Validation Study",
+        "Multicenter Study"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42592862/",
+      "doi_url": "https://doi.org/10.1093/ehjqcco/qcag128"
     },
     {
       "pmid": "43210818",
@@ -302,41 +332,6 @@
       ],
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43122459/",
       "doi_url": "https://doi.org/10.1177/09287329261511195"
-    },
-    {
-      "pmid": "43196495",
-      "title": "Artificial Intelligence-Enabled Electrocardiography Predicts Early Mortality in Patients With Acute Myeloid Leukemia.",
-      "journal": "JACC. CardioOncology",
-      "abstract": "BACKGROUND: Clinical outcomes of newly diagnosed acute myeloid leukemia (AML) are highly heterogeneous, highlighting the need for accurate risk stratification at initial diagnosis. Although long-term mortality is largely driven by genomic profiles, the determinants of early mortality remain poorly characterized. Artificial intelligence-enabled electrocardiography (AI-ECG) has emerged as a promising prognostic tool for cardiovascular risk and may also reflect systemic physiological conditions, but its role in predicting early mortality in AML has not been well established.\n\nOBJECTIVES: The purpose of this study was to evaluate the utility of an AI-ECG model in predicting early mortality among patients with newly diagnosed AML.\n\nMETHODS: A transformer-based AI-ECG model was developed using 341,151 publicly available electrocardiograms. The model was then tested in a cohort of patients with AML treated at a tertiary medical center (n = 478). Early mortality was defined as death within 30 days of diagnosis. Model performance was assessed using the area under the receiver-operating characteristic curve (AUC) and area under the precision-recall curve (AUPRC) and compared with that of conventional clinical risk factors.\n\nRESULTS: The median age of the AML patient cohort was 62.6 years (Q1-Q3: 50.5-72.3 years) and 56.3% of patients were men. The 30-day mortality was 11.5%. The AI-ECG model predicted early mortality from a single baseline ECG with an AUC of 0.78 (95% CI: 0.71-0.84) and an AUPRC of 0.35 (95% CI: 0.25-0.50). The discrimination of the AI-ECG model was greater than that of age and the Charlson Comorbidity Index and comparable to that of the Hematopoietic Cell Transplantation-specific Comorbidity Index composite model. Using the median AI-ECG score as the threshold, the model achieved a sensitivity of 83.6%, specificity of 54.4%, positive predictive value of 19.2%, negative predictive value of 96.2% and an F1 score of 0.313. Patients classified as high-risk by AI-ECG had a significantly higher hazard of early mortality (HR: 4.38; 95% CI: 2.02-9.54: P < 0.001) than those in the low-risk group after adjustment for clinical risk factors. The prognostic performance of the AI-ECG model was validated in an independent external cohort, where higher AI-ECG risk was significantly associated with increased early mortality (P < 0.001). Electrophysiological features such as low QRS voltage and left anterior fascicular block were more frequently observed in high-risk patients.\n\nCONCLUSIONS: AI-ECG stratifies the risk of early mortality in patients with newly diagnosed AML. Incorporating AI-ECG into clinical risk assessment at diagnosis may help refine risk-adapted management strategies.",
-      "authors": [
-        "Yu-Chung Hsiao",
-        "Kuo-Hsuan Hung",
-        "Li-Tan Yang",
-        "Tsung-Yu Ko",
-        "Jih Chang Yu",
-        "Chu-Yi Chan",
-        "Hsiao-Wen Kao",
-        "Yu Tsao",
-        "Kai-Chung Liu",
-        "Kuan-Chen Wang",
-        "Mao-Shin Lin",
-        "Lian-Yu Lin",
-        "Hsien-Li Kao",
-        "Xavier Cheng-Hong Tsai",
-        "Hsin-An Hou",
-        "Hwei-Fang Tien",
-        "Wen-Chien Chou",
-        "Chi-Yuan Yao",
-        "Kai-Chien Yang",
-        "Chau-Chung Wu"
-      ],
-      "published_on": "2026-12-16",
-      "doi": "10.1016/j.jaccao.2026.09.014",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43196495/",
-      "doi_url": "https://doi.org/10.1016/j.jaccao.2026.09.014"
     }
   ],
   "error": null,
