@@ -18,8 +18,8 @@
     "source": "PubMed",
     "status": "ready",
     "message": "Refresh complete.",
-    "last_attempt_at": "2026-12-22T03:08:30.459690+00:00",
-    "last_success_at": "2026-12-22T03:08:30.877711+00:00",
+    "last_attempt_at": "2026-12-23T05:29:11.363061+00:00",
+    "last_success_at": "2026-12-23T05:29:12.038807+00:00",
     "count": 15,
     "papers": [
       {
@@ -360,6 +360,6 @@
     "last_push_count": 0,
     "notified_paper_ids": []
   },
-  "next_refresh_at": "2026-12-23T03:08:30.877711+00:00",
+  "next_refresh_at": "2026-12-24T05:29:12.038807+00:00",
   "next_push_at": null
 }
