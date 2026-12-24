@@ -18,8 +18,8 @@
     "source": "PubMed",
     "status": "ready",
     "message": "Refresh complete.",
-    "last_attempt_at": "2026-12-23T05:29:11.363061+00:00",
-    "last_success_at": "2026-12-23T05:29:12.038807+00:00",
+    "last_attempt_at": "2026-12-24T05:52:07.071665+00:00",
+    "last_success_at": "2026-12-24T05:52:08.057462+00:00",
     "count": 15,
     "papers": [
       {
@@ -65,24 +65,6 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42933187/",
         "doi_url": "https://doi.org/10.1016/j.cmpb.2026.109688"
-      },
-      {
-        "pmid": "42784719",
-        "title": "Artificial intelligence-enabled detection of left ventricular hypertrophy using a single-lead electrocardiogram: a pilot study for wearable-based screening.",
-        "journal": "Proceedings (Baylor University. Medical Center)",
-        "abstract": "BACKGROUND: Left ventricular hypertrophy (LVH) is an independent predictor of cardiovascular morbidity and mortality. Single-lead electrocardiogram (ECG) tracings from consumer wearable devices may enable scalable screening for LVH where standard 12-lead ECG acquisition is not feasible.\n\nMETHODS: We developed a transformer-based deep learning model to detect LVH using single-lead ECG (lead I) combined with demographic variables and benchmarked performance against a 12-lead ECG model within the same framework. The PTB-XL dataset (21,837 cardiologist-annotated ECGs from 18,885 patients) was used. Models were trained on (a) lead I only, (b) lead I plus demographics (age, sex, body mass index), and (c) 12-lead plus demographics. Classification thresholds were selected to achieve ≥90% specificity consistent with a rule-in screening paradigm.\n\nRESULTS: The lead I-only model achieved an area under the curve (AUC) of 0.874 ± 0.062 (sensitivity 69.1% ± 18.9%, specificity 90.1% ± 0.1%). Incorporation of demographic variables improved performance to AUC 0.928 ± 0.017 (sensitivity 84.7% ± 4.2%, specificity 90.6% ± 0.7%). The 12-lead model with demographics achieved AUC 0.939 ± 0.007 (sensitivity 85.9% ± 2.0%, specificity 90.1% ± 0.1%).\n\nCONCLUSIONS: Single-lead ECG combined with demographic variables enables detection of electrocardiographic LVH with performance approaching that of 12-lead ECG models, supporting the feasibility of wearable-based screening pending validation against imaging-confirmed LVH.",
-        "authors": [
-          "Shahana Nandy",
-          "Sneha Nandy",
-          "Siddhartha Dalal"
-        ],
-        "published_on": "2026-09-24",
-        "doi": "10.1080/08998280.2026.2735142",
-        "publication_types": [
-          "Journal Article"
-        ],
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42784719/",
-        "doi_url": "https://doi.org/10.1080/08998280.2026.2735142"
       },
       {
         "pmid": "42592862",
@@ -348,6 +330,41 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43122459/",
         "doi_url": "https://doi.org/10.1177/09287329261511195"
+      },
+      {
+        "pmid": "43196495",
+        "title": "Artificial Intelligence-Enabled Electrocardiography Predicts Early Mortality in Patients With Acute Myeloid Leukemia.",
+        "journal": "JACC. CardioOncology",
+        "abstract": "BACKGROUND: Clinical outcomes of newly diagnosed acute myeloid leukemia (AML) are highly heterogeneous, highlighting the need for accurate risk stratification at initial diagnosis. Although long-term mortality is largely driven by genomic profiles, the determinants of early mortality remain poorly characterized. Artificial intelligence-enabled electrocardiography (AI-ECG) has emerged as a promising prognostic tool for cardiovascular risk and may also reflect systemic physiological conditions, but its role in predicting early mortality in AML has not been well established.\n\nOBJECTIVES: The purpose of this study was to evaluate the utility of an AI-ECG model in predicting early mortality among patients with newly diagnosed AML.\n\nMETHODS: A transformer-based AI-ECG model was developed using 341,151 publicly available electrocardiograms. The model was then tested in a cohort of patients with AML treated at a tertiary medical center (n = 478). Early mortality was defined as death within 30 days of diagnosis. Model performance was assessed using the area under the receiver-operating characteristic curve (AUC) and area under the precision-recall curve (AUPRC) and compared with that of conventional clinical risk factors.\n\nRESULTS: The median age of the AML patient cohort was 62.6 years (Q1-Q3: 50.5-72.3 years) and 56.3% of patients were men. The 30-day mortality was 11.5%. The AI-ECG model predicted early mortality from a single baseline ECG with an AUC of 0.78 (95% CI: 0.71-0.84) and an AUPRC of 0.35 (95% CI: 0.25-0.50). The discrimination of the AI-ECG model was greater than that of age and the Charlson Comorbidity Index and comparable to that of the Hematopoietic Cell Transplantation-specific Comorbidity Index composite model. Using the median AI-ECG score as the threshold, the model achieved a sensitivity of 83.6%, specificity of 54.4%, positive predictive value of 19.2%, negative predictive value of 96.2% and an F1 score of 0.313. Patients classified as high-risk by AI-ECG had a significantly higher hazard of early mortality (HR: 4.38; 95% CI: 2.02-9.54: P < 0.001) than those in the low-risk group after adjustment for clinical risk factors. The prognostic performance of the AI-ECG model was validated in an independent external cohort, where higher AI-ECG risk was significantly associated with increased early mortality (P < 0.001). Electrophysiological features such as low QRS voltage and left anterior fascicular block were more frequently observed in high-risk patients.\n\nCONCLUSIONS: AI-ECG stratifies the risk of early mortality in patients with newly diagnosed AML. Incorporating AI-ECG into clinical risk assessment at diagnosis may help refine risk-adapted management strategies.",
+        "authors": [
+          "Yu-Chung Hsiao",
+          "Kuo-Hsuan Hung",
+          "Li-Tan Yang",
+          "Tsung-Yu Ko",
+          "Jih Chang Yu",
+          "Chu-Yi Chan",
+          "Hsiao-Wen Kao",
+          "Yu Tsao",
+          "Kai-Chung Liu",
+          "Kuan-Chen Wang",
+          "Mao-Shin Lin",
+          "Lian-Yu Lin",
+          "Hsien-Li Kao",
+          "Xavier Cheng-Hong Tsai",
+          "Hsin-An Hou",
+          "Hwei-Fang Tien",
+          "Wen-Chien Chou",
+          "Chi-Yuan Yao",
+          "Kai-Chien Yang",
+          "Chau-Chung Wu"
+        ],
+        "published_on": "2026-12-16",
+        "doi": "10.1016/j.jaccao.2026.09.014",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43196495/",
+        "doi_url": "https://doi.org/10.1016/j.jaccao.2026.09.014"
       }
     ],
     "error": null,
@@ -360,6 +377,6 @@
     "last_push_count": 0,
     "notified_paper_ids": []
   },
-  "next_refresh_at": "2026-12-24T05:29:12.038807+00:00",
+  "next_refresh_at": "2026-12-25T05:52:08.057462+00:00",
   "next_push_at": null
 }
