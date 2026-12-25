@@ -2,8 +2,8 @@
   "source": "PubMed",
   "status": "ready",
   "message": "Refresh complete.",
-  "last_attempt_at": "2026-12-24T05:52:07.071665+00:00",
-  "last_success_at": "2026-12-24T05:52:08.057462+00:00",
+  "last_attempt_at": "2026-12-25T13:23:02.307382+00:00",
+  "last_success_at": "2026-12-25T13:23:02.707828+00:00",
   "count": 15,
   "papers": [
     {
@@ -51,6 +51,23 @@
       "doi_url": "https://doi.org/10.1016/j.cmpb.2026.109688"
     },
     {
+      "pmid": "43237407",
+      "title": "Optimization-Based Gradient Boost-Enabled Deep Convolutional Network for Non-ST-Elevation Myocardial Infarction Diagnosis.",
+      "journal": "Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions",
+      "abstract": "BACKGROUND: Non-ST-Elevation Myocardial Infarction (NSTEMI) is a condition caused by partial blockage of blood flow to the heart muscle. Early diagnosis is crucial as it facilitates timely interventions to reduce mortality rates. Existing electrocardiogram (ECG) signal-based diagnostic mechanisms have various drawbacks in reducing high-frequency artifacts. Moreover, their performance is affected by data complexities and misinterpretation of classes.\n\nAIMS: To address these challenges, this research proposes a Navigational Sniffing Optimization-based Gradient Boost-enabled Deep Convolutional Neural Network (NSO-GBDCN) approach for the diagnosis of NSTEMI using ECG signals.\n\nMETHODS: The wavelet transform mechanism used in the model denoises the signal to improve flexibility. Moreover, the empirical component analysis (ECA)-based feature extraction approach reduces the dimensionality of the signals, thereby enhancing computational efficiency. The deep convolutional layers and the Gradient Boosting Machine (GBM) utilized for classification reduce overfitting by capturing sufficient details. NSO-GBDCN minimizes the computational cost and provides stable convergence by tuning the hyperparameters with the navigational sniffing optimization (NSO) algorithm.\n\nRESULTS: The NSO-GBDCN demonstrates a stable performance with the PTB Diagnostic ECG dataset, NSO-GBDCN attained an accuracy of 96.16%, F1-Score of 96.21%, precision of 96.20%, sensitivity of 96.10%, and specificity of 96.23%, under 80% training, and an accuracy of 96.07%, sensitivity of 94.64%, specificity of 97.50%, F1-Score of 97.14%, and precision of 96.79%, under 10-fold validation.\n\nCONCLUSION: From the observation, the proposed model provide better accuracy with the existence of various feature engineering techniques, thus addressing the drawbacks in the existing mechanism.",
+      "authors": [
+        "Sachin Sambhaji Patil",
+        "Anurag Shrivastava"
+      ],
+      "published_on": "2026-12-24",
+      "doi": "10.1002/ccd.71135",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43237407/",
+      "doi_url": "https://doi.org/10.1002/ccd.71135"
+    },
+    {
       "pmid": "42592862",
       "title": "Development and external validation of an AI-ECG algorithm for estimating elevated serum NT-proBNP levels.",
       "journal": "European heart journal. Quality of care & clinical outcomes",
@@ -79,6 +96,27 @@
       ],
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42592862/",
       "doi_url": "https://doi.org/10.1093/ehjqcco/qcag128"
+    },
+    {
+      "pmid": "43237915",
+      "title": "MEMS Intelligent CAD Detection System Based on Synchronized PCG-ECG Signals.",
+      "journal": "Biosensors",
+      "abstract": "The non-invasive, auxiliary identification of coronary artery disease (CAD) is a subject of significant research interest. A phonocardiogram (PCG) and an electrocardiogram (ECG) provide information on the mechanical and electrical activities of the heart, respectively. Recording both signals simultaneously allows segments from the same time interval to be paired for joint analysis. This study aims to develop and evaluate an auxiliary detection system for CAD that integrates synchronous PCG-ECG acquisition with automated classification. Clinical signals were acquired using a self-developed, micro-electromechanical system (MEMS)-based PCG-ECG synchronous auscultation system. The dataset comprises 128 patients with CAD and 125 control subjects; the data were partitioned into training and testing sets based on the individual subjects. The one-dimensional model combined wavelet convolutions with a Transformer encoder to analyze paired PCG and ECG sequences. The two-dimensional model used an ImageNet-pretrained EfficientNetV2 backbone and an encoder to analyze continuous wavelet transform scalograms. Both models fused PCG and ECG features by element-wise addition. On the clinical test set, the one- and two-dimensional models achieved segment-level classification accuracies of 97.84% and 98.92%, respectively. Both models were integrated into the auscultation system's host software and deployed locally using ONNX Runtime. In each inference run, the software averaged the predicted probabilities from both models across five randomly selected, non-overlapping 2 s segments. Deployment was evaluated using recordings collected separately from 10 newly recruited patients with CAD and 10 newly recruited healthy participants. Across repeated inference runs, the mean within-participant proportions of correct predictions were 94.28% in the CAD group and 93.94% in the healthy group. These findings demonstrate the feasibility of integrating synchronized PCG-ECG acquisition, signal processing, and automated CAD classification into a single workflow and support further clinical evaluation for non-invasive CAD screening.",
+      "authors": [
+        "Pengcheng Shi",
+        "Xinyi Wang",
+        "Tao Zhang",
+        "Fangyuan Chen",
+        "Jiangong Cui",
+        "Guojun Zhang"
+      ],
+      "published_on": "2026-12-24",
+      "doi": "10.3390/bios16120733",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43237915/",
+      "doi_url": "https://doi.org/10.3390/bios16120733"
     },
     {
       "pmid": "43210818",
@@ -294,61 +332,6 @@
       ],
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43128205/",
       "doi_url": "https://doi.org/10.1039/d6mh01113f"
-    },
-    {
-      "pmid": "43122459",
-      "title": "Arrhythmia classification using an improved DySCA attention mechanism and multi-scale ResNet.",
-      "journal": "Technology and health care : official journal of the European Society for Engineering and Medicine",
-      "abstract": "BackgroundAccurate arrhythmia diagnosis is critical for cardiovascular care, yet current deep learning methods are hindered by insufficient accuracy, poor generalization, high parameter counts, and inadequate capture of multi-scale temporal features in ECG signals.ObjectiveThis study develops a comprehensive solution that jointly addresses data imbalance, multi-scale feature learning, and model efficiency to achieve robust and lightweight arrhythmia classification.MethodsWe fuse four publicly available ECG datasets (MIT-BIH, AHA, QT, CSE) with a self-collected dataset into a unified set of 100,658 ten-second segments, and propose a Boundary-aware Adaptive Synthetic Oversampling (BPASO) method to augment minority classes. A multi-scale ResNet with dense connections and a feature pyramid network (DenseFPN-ResNet) is designed, using 1 × 3, 1 × 5, and 1 × 7 convolutional kernels to extract local morphology at different resolutions. We further introduce a Dynamic Spatial-Channel Attention (DySCA) module with a learnable temperature parameter and GRU-based dynamic gating to recalibrate both channel and spatial importance. Finally, depthwise separable convolutions replace standard convolutions to reduce model size.ResultsThe proposed Dce-MSResNet achieves 99.60% overall accuracy, maintaining 99.32-99.41% across varied datasets. Minority-class recall reaches 98.05% (S) and 96.50% (V), with F1-scores of 93.05% and 97.74%, respectively. Parameters are reduced by 30.38% compared to the baseline, demonstrating a superior accuracy-efficiency trade-off.ConclusionBy synergistically integrating data augmentation, multi-scale feature extraction, dynamic attention, and lightweight design, our framework offers a highly accurate, robust, and efficient solution for arrhythmia classification, well-suited for wearable devices and automated clinical diagnosis.",
-      "authors": [
-        "Yanling Zhang",
-        "Pengge Lei",
-        "Liming Han",
-        "Weijing Nie",
-        "Ning Li"
-      ],
-      "published_on": "2026-12-02",
-      "doi": "10.1177/09287329261511195",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43122459/",
-      "doi_url": "https://doi.org/10.1177/09287329261511195"
-    },
-    {
-      "pmid": "43196495",
-      "title": "Artificial Intelligence-Enabled Electrocardiography Predicts Early Mortality in Patients With Acute Myeloid Leukemia.",
-      "journal": "JACC. CardioOncology",
-      "abstract": "BACKGROUND: Clinical outcomes of newly diagnosed acute myeloid leukemia (AML) are highly heterogeneous, highlighting the need for accurate risk stratification at initial diagnosis. Although long-term mortality is largely driven by genomic profiles, the determinants of early mortality remain poorly characterized. Artificial intelligence-enabled electrocardiography (AI-ECG) has emerged as a promising prognostic tool for cardiovascular risk and may also reflect systemic physiological conditions, but its role in predicting early mortality in AML has not been well established.\n\nOBJECTIVES: The purpose of this study was to evaluate the utility of an AI-ECG model in predicting early mortality among patients with newly diagnosed AML.\n\nMETHODS: A transformer-based AI-ECG model was developed using 341,151 publicly available electrocardiograms. The model was then tested in a cohort of patients with AML treated at a tertiary medical center (n = 478). Early mortality was defined as death within 30 days of diagnosis. Model performance was assessed using the area under the receiver-operating characteristic curve (AUC) and area under the precision-recall curve (AUPRC) and compared with that of conventional clinical risk factors.\n\nRESULTS: The median age of the AML patient cohort was 62.6 years (Q1-Q3: 50.5-72.3 years) and 56.3% of patients were men. The 30-day mortality was 11.5%. The AI-ECG model predicted early mortality from a single baseline ECG with an AUC of 0.78 (95% CI: 0.71-0.84) and an AUPRC of 0.35 (95% CI: 0.25-0.50). The discrimination of the AI-ECG model was greater than that of age and the Charlson Comorbidity Index and comparable to that of the Hematopoietic Cell Transplantation-specific Comorbidity Index composite model. Using the median AI-ECG score as the threshold, the model achieved a sensitivity of 83.6%, specificity of 54.4%, positive predictive value of 19.2%, negative predictive value of 96.2% and an F1 score of 0.313. Patients classified as high-risk by AI-ECG had a significantly higher hazard of early mortality (HR: 4.38; 95% CI: 2.02-9.54: P < 0.001) than those in the low-risk group after adjustment for clinical risk factors. The prognostic performance of the AI-ECG model was validated in an independent external cohort, where higher AI-ECG risk was significantly associated with increased early mortality (P < 0.001). Electrophysiological features such as low QRS voltage and left anterior fascicular block were more frequently observed in high-risk patients.\n\nCONCLUSIONS: AI-ECG stratifies the risk of early mortality in patients with newly diagnosed AML. Incorporating AI-ECG into clinical risk assessment at diagnosis may help refine risk-adapted management strategies.",
-      "authors": [
-        "Yu-Chung Hsiao",
-        "Kuo-Hsuan Hung",
-        "Li-Tan Yang",
-        "Tsung-Yu Ko",
-        "Jih Chang Yu",
-        "Chu-Yi Chan",
-        "Hsiao-Wen Kao",
-        "Yu Tsao",
-        "Kai-Chung Liu",
-        "Kuan-Chen Wang",
-        "Mao-Shin Lin",
-        "Lian-Yu Lin",
-        "Hsien-Li Kao",
-        "Xavier Cheng-Hong Tsai",
-        "Hsin-An Hou",
-        "Hwei-Fang Tien",
-        "Wen-Chien Chou",
-        "Chi-Yuan Yao",
-        "Kai-Chien Yang",
-        "Chau-Chung Wu"
-      ],
-      "published_on": "2026-12-16",
-      "doi": "10.1016/j.jaccao.2026.09.014",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43196495/",
-      "doi_url": "https://doi.org/10.1016/j.jaccao.2026.09.014"
     }
   ],
   "error": null,
