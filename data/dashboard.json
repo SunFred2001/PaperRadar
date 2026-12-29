@@ -18,8 +18,8 @@
     "source": "PubMed",
     "status": "ready",
     "message": "Refresh complete.",
-    "last_attempt_at": "2026-12-27T20:28:46.946214+00:00",
-    "last_success_at": "2026-12-27T20:28:47.903157+00:00",
+    "last_attempt_at": "2026-12-29T02:15:00.955749+00:00",
+    "last_success_at": "2026-12-29T02:15:01.988593+00:00",
     "count": 15,
     "papers": [
       {
@@ -289,6 +289,23 @@
         "doi_url": "https://doi.org/10.1080/10255842.2026.2773606"
       },
       {
+        "pmid": "43246078",
+        "title": "Energy-efficient Wearable Device for Continuous Electrocardiography Acquisition and Immediate Cardiac Arrhythmia Classification.",
+        "journal": "Journal of medical signals and sensors",
+        "abstract": "BACKGROUND: Cardiovascular diseases remain one of the leading causes of mortality worldwide, highlighting the need for continuous and reliable cardiac monitoring systems capable of supporting early diagnosis of arrhythmias. Recent advances in wearable sensing technologies and embedded artificial intelligence have created new opportunities for intelligent ambulatory electrocardiography (ECG) monitoring. However, many existing studies primarily focus on either developing sophisticated deep learning algorithms or designing wearable acquisition hardware independently, while relatively few present an integrated end-to-end framework combining both aspects with clinically acquired data.\n\nMETHODS: This paper presents an integrated wearable ECG monitoring system consisting of a dedicated ECG acquisition platform, clinically collected ECG recordings, and a lightweight fully convolutional neural network designed for resource-constrained embedded implementation.\n\nRESULTS: The proposed wearable hardware was developed to continuously acquire ECG signals, and a comprehensive clinical dataset was established through hospital-based data collection using the developed device. A lightweight fully convolutional neural network was subsequently designed to perform automatic ECG classification while maintaining low computational complexity suitable for portable embedded platforms.\n\nCONCLUSION: Experimental results demonstrate that the proposed framework achieves reliable arrhythmia classification performance while preserving computational efficiency required for real-time embedded deployment. The combination of wearable ECG acquisition, clinically acquired data, and lightweight deep learning provides an effective end-to-end solution for practical intelligent cardiac monitoring systems and demonstrates the feasibility of integrating embedded artificial intelligence into wearable healthcare applications.",
+        "authors": [
+          "Mohammad Hossein Vafaie",
+          "Hamidreza Besharatnejad"
+        ],
+        "published_on": "2026-12-28",
+        "doi": "10.4103/jmss.jmss_9_26",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43246078/",
+        "doi_url": "https://doi.org/10.4103/jmss.jmss_9_26"
+      },
+      {
         "pmid": "43177315",
         "title": "An Ultra-Lightweight Memory-Centric Accelerator for Edge ECG Classification Using RISC-V Custom Instructions.",
         "journal": "Sensors (Basel, Switzerland)",
@@ -321,33 +338,6 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43129956/",
         "doi_url": "https://doi.org/10.17305/bb.2026.15146"
-      },
-      {
-        "pmid": "43128205",
-        "title": "Dual-mode tunable Gaussian organic electrochemical transistors enabling Gaussian attention and dendritic computation.",
-        "journal": "Materials horizons",
-        "abstract": "Gaussian functions are core computational primitives for probabilistic inference, attention, and dendritic integration in next-generation neuromorphic systems. However, hardware that can physically instantiate and quantitatively program Gaussian kernels in a single compact device-circuit framework remains challenging. In this work, we present Gaussian organic electrochemical transistors (OECTs) using poly(benzimidazobenzophenanthroline) (BBL), combining ion-electron coupled electrochemical gating with external circuit assistance to configure voltage-dependent and time-dependent Gaussian responses. These responses support dendritic nonlinear computation and temporal Gaussian attention. Leveraging this framework, we demonstrate a simulated spiking neural network (SNN) for electrocardiogram (ECG) analysis based on experimentally measured OECT parameters, achieving peak test accuracies of 97.2% in arrhythmia classification, rising to 98.5% with Gaussian-enhanced preprocessing (GEP), and 81.5% accuracy in obstructive sleep apnea (OSA) classification, each within 0.2-0.4 percentage points of the corresponding ideal-Gaussian model. This work showcases programmable Gaussian OECTs as a promising platform for neuromorphic computing, offering a bio-inspired, low-voltage approach to bridging artificial intelligence with biological information processing.",
-        "authors": [
-          "Lichao Peng",
-          "Sai Jiang",
-          "Jiandong Yan",
-          "Jinrui Sun",
-          "Chaoran Wu",
-          "Xingyu Chen",
-          "Ziyan Zhang",
-          "Sheng Li",
-          "Qijing Wang",
-          "Huafei Guo",
-          "Jianhua Qiu",
-          "Yun Li"
-        ],
-        "published_on": "2026-12-03",
-        "doi": "10.1039/d6mh01113f",
-        "publication_types": [
-          "Journal Article"
-        ],
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43128205/",
-        "doi_url": "https://doi.org/10.1039/d6mh01113f"
       }
     ],
     "error": null,
@@ -360,6 +350,6 @@
     "last_push_count": 0,
     "notified_paper_ids": []
   },
-  "next_refresh_at": "2026-12-28T20:28:47.903157+00:00",
+  "next_refresh_at": "2026-12-30T02:15:01.988593+00:00",
   "next_push_at": null
 }
