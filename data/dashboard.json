@@ -18,8 +18,8 @@
     "source": "PubMed",
     "status": "ready",
     "message": "Refresh complete.",
-    "last_attempt_at": "2026-12-30T07:44:22.155425+00:00",
-    "last_success_at": "2026-12-30T07:44:24.617099+00:00",
+    "last_attempt_at": "2026-12-31T10:25:27.385115+00:00",
+    "last_success_at": "2026-12-31T10:25:27.964407+00:00",
     "count": 15,
     "papers": [
       {
@@ -82,6 +82,24 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43237407/",
         "doi_url": "https://doi.org/10.1002/ccd.71135"
+      },
+      {
+        "pmid": "43257314",
+        "title": "Enhancing Healthcare Fog Networks Using an Integrated Blockchain-Driven, Software-Defined Networking and Zero-Trust Security Framework.",
+        "journal": "Journal of visualized experiments : JoVE",
+        "abstract": "The digitalization of healthcare has highlighted challenges related to data management, information security, interoperability, privacy protection, data preservation, optimization, real-time monitoring, and clinical decision-making. Traditional healthcare systems remain vulnerable to data breaches, limited transparency, compromised data integrity, and inadequate trust among stakeholders. This study proposes a blockchain-distributed ledger technology (BDLT)-enabled smart healthcare framework that integrates Hyperledger Fabric (HF), Internet of Medical Things (IoMT) sensors, and artificial intelligence (AI) to enhance healthcare security and clinical intelligence. The proposed framework incorporates heterogeneous medical sensors for continuous monitoring of blood glucose, electrocardiogram (ECG), blood oxygen saturation (SpO &#8322; ), and body temperature. Physiological data are transmitted to fog gateways for preprocessing, normalization, and encryption. A permissioned HF network provides immutable records, role-based access control through Membership Service Providers (MSPs), and automated policy enforcement through chaincode. Large medical records are stored off-chain, while cryptographic hashes are anchored on-chain using zero-trust security principles to ensure data integrity, non-repudiation, and traceability. For clinical intelligence, support vector machine (SVM) and random forest (RF) algorithms perform disease classification and risk stratification, while a convolutional neural network (CNN) extracts ECG features. Simulation results demonstrate a diagnostic accuracy of 98.33%, precision of 97.85%, efficiency of 97.62%, and effectiveness of 97.73% across multiple clinical datasets. The HF network achieves a reported transaction latency of 0.26% while supporting secure data sharing and scalability. The findings suggest that integrating BDLT, IoMT, and AI can enhance interoperability, data protection, and clinical decision-making, providing a scalable framework for patient-centered smart healthcare systems.",
+        "authors": [
+          "Sultan Algarni",
+          "Roobaea Alroobaea"
+        ],
+        "published_on": "2026-12-30",
+        "doi": "10.3791/74720",
+        "publication_types": [
+          "Journal Article",
+          "Video-Audio Media"
+        ],
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43257314/",
+        "doi_url": "https://doi.org/10.3791/74720"
       },
       {
         "pmid": "42592862",
@@ -321,23 +339,6 @@
         ],
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43177315/",
         "doi_url": "https://doi.org/10.3390/s26237731"
-      },
-      {
-        "pmid": "43129956",
-        "title": "Scalogram-based explainable deep learning for classifying ischemia-related and conduction-related ECG patterns.",
-        "journal": "Biomolecules & biomedicine",
-        "abstract": "Ischemic heart disease (IHD) and left bundle branch block (LBBB) can produce overlapping electrocardiogram (ECG) patterns. This study compared time-frequency ECG representations with conventional features and raw ECG images for classification and characterized model behavior. We analyzed 10,788 samples from PTB-XL and CPSC-2018 using study-defined healthy control (HC), IHD, and LBBB groups. Thirty-two morphological, statistical, and frequency-based features were used to train six machine-learning models, while convolutional neural networks (CNNs) were trained using raw ECG images and continuous wavelet transform (CWT) scalograms. A held-out test set comprised 3,237 recordings from distinct PTB-XL participants. Model behavior was examined through single-lead evaluation and frequency-band perturbation; the latter included training and test samples and measured posterior-probability changes after masking frequency-associated image regions. The best scalogram-based models achieved 94% accuracy, compared with 84% for machine learning and 89% for the raw-ECG-image model. V5 and V6 were the highest-performing individual leads. Perturbation revealed greater posterior-probability changes after masking regions corresponding to approximately 1.5-3 and 5-10 Hz in HC and 18-33 Hz in LBBB, whereas IHD showed broader spectral sensitivity. Frequency-region effects were significant within each group (p < 0.001). Scalogram-based CNNs achieved superior performance in classifying the study-defined categories, minimizing cross-misclassification in distinguishing IHD from LBBB. Lead-wise and frequency-band analyses provided complementary quantitative information about model behavior. External and prospective validation is required to establish generalizability and clinical utility.",
-        "authors": [
-          "Serkan Uslu",
-          "Semir Ozdemir"
-        ],
-        "published_on": "2026-12-03",
-        "doi": "10.17305/bb.2026.15146",
-        "publication_types": [
-          "Journal Article"
-        ],
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43129956/",
-        "doi_url": "https://doi.org/10.17305/bb.2026.15146"
       }
     ],
     "error": null,
@@ -350,6 +351,6 @@
     "last_push_count": 0,
     "notified_paper_ids": []
   },
-  "next_refresh_at": "2026-12-31T07:44:24.617099+00:00",
+  "next_refresh_at": "2027-01-01T10:25:27.964407+00:00",
   "next_push_at": null
 }
