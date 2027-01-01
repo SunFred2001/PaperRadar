@@ -2,8 +2,8 @@
   "source": "PubMed",
   "status": "ready",
   "message": "Refresh complete.",
-  "last_attempt_at": "2026-12-31T10:25:27.385115+00:00",
-  "last_success_at": "2026-12-31T10:25:27.964407+00:00",
+  "last_attempt_at": "2027-01-01T16:28:59.489224+00:00",
+  "last_success_at": "2027-01-01T16:29:00.284009+00:00",
   "count": 15,
   "papers": [
     {
@@ -23,6 +23,48 @@
       ],
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43105081/",
       "doi_url": "https://doi.org/10.1002/snz2.70094"
+    },
+    {
+      "pmid": "43254813",
+      "title": "DeepCardia: An Attention-Guided Deep Learning Framework With Categorical Embeddings and Focal Loss for Robust Heart Disease Diagnosis.",
+      "journal": "IET systems biology",
+      "abstract": "Heart disease is a major global health concern, highlighting the need for reliable computational methods for early detection. Traditional machine-learning approaches may struggle to capture complex, nonlinear relationships among clinical variables. This study investigates an Attention-Guided Deep Learning (AGDL) architecture that combines categorical embeddings, fully connected representation-learning layers, feature-level attention, focal-loss optimisation, and regularisation for heart disease prediction. Continuous variables were standardised, while categorical variables such as disease status, gender, and education level were transformed using trainable embedding layers. The resulting representations were concatenated and processed through fully connected layers, with attention mechanisms emphasising informative features. Dropout, L2 regularisation, and early stopping were employed to reduce overfitting, while focal loss emphasised difficult-to-classify cases. Experiments were conducted on 302 unique patient records using a stratified 80:20 train-test split. AGDL achieved 81.97% accuracy, 80.56% precision, 87.88% recall, 84.06% F1-score, and 0.8864 ROC-AUC. Compared with Logistic Regression, AGDL improved accuracy, recall, F1-score, and ROC-AUC. These findings demonstrate the potential of attention-based representation learning for structured heart disease prediction, although validation on larger, independent clinical cohorts is needed.",
+      "authors": [
+        "M Priyadharshini",
+        "Yogesh Kumar Sharma",
+        "V Murugesh",
+        "Arvind Panwar",
+        "Abdelaziz A Abdelhamid",
+        "Ehab Seif Ghith",
+        "Hanaa A Abdallah",
+        "M D Monish Khan",
+        "Aseel Smerat",
+        "Sarita Simaiya"
+      ],
+      "published_on": "2026-12-30",
+      "doi": "10.1049/syb2.70097",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43254813/",
+      "doi_url": "https://doi.org/10.1049/syb2.70097"
+    },
+    {
+      "pmid": "43033403",
+      "title": "Potter-Optimized Multiscale Bayesian Gated Axial Quantized Attention Network for Robust Multichannel EEG-ECG-Based Seizure Prediction.",
+      "journal": "Developmental neurobiology",
+      "abstract": "Accurate seizure prediction from physiological signals remains challenging because electroencephalography (EEG)-ECG recordings contain substantial noise, nonlinear temporal patterns, inter-subject variability, and complex cross-modal dependencies. To address these challenges, this study proposes a Potter-Optimized Multiscale Bayesian Gated Axial Quantized Attention Network (PM-BGAQAN) for robust three-state seizure prediction using multichannel EEG-ECG signals. The framework first employs adaptive weighted mean filter (AWMF) to suppress physiological noise while preserving relevant signal characteristics, followed by Convolutional Swin-Transformer Network (CSTN) for hierarchical multiscale spatiotemporal feature extraction and multimodal EEG-ECG representation learning. Inclusion of Bayesian Asymmetric Quantized Neural Network (BAQNN) is followed next for uncertainty-aware quantized features, whereas multiscale gated axial reverse attention (MGARA) exploits the discriminatory power of multiscale temporal dependencies using gated axial attention. Finally, Potter Optimization Algorithm (POA) optimizes the network parameters to improve classification performance and convergence. The proposed framework is evaluated using the Siena Scalp EEG dataset with timestamp metadata and the SeizeIT2 EEG-ECG wearable dataset for classification of preictal, ictal, and interictal states. Experimental results demonstrate an overall classification accuracy of 99.86%, whereas subject-independent validation achieves 98.06% average accuracy across the evaluated datasets. Ablation analysis further confirms the contribution of the individual components to the integrated framework. The results indicate that PM-BGAQAN provides an effective multimodal representation-learning strategy for robust seizure-state prediction and establishes a basis for future real-time, wearable, and clinically validated seizure monitoring systems.",
+      "authors": [
+        "G Shobana",
+        "K R Baskaran"
+      ],
+      "published_on": "2026-11-15",
+      "doi": "10.1002/dneu.70073",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43033403/",
+      "doi_url": "https://doi.org/10.1002/dneu.70073"
     },
     {
       "pmid": "42933187",
@@ -49,6 +91,129 @@
       ],
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42933187/",
       "doi_url": "https://doi.org/10.1016/j.cmpb.2026.109688"
+    },
+    {
+      "pmid": "42784719",
+      "title": "Artificial intelligence-enabled detection of left ventricular hypertrophy using a single-lead electrocardiogram: a pilot study for wearable-based screening.",
+      "journal": "Proceedings (Baylor University. Medical Center)",
+      "abstract": "BACKGROUND: Left ventricular hypertrophy (LVH) is an independent predictor of cardiovascular morbidity and mortality. Single-lead electrocardiogram (ECG) tracings from consumer wearable devices may enable scalable screening for LVH where standard 12-lead ECG acquisition is not feasible.\n\nMETHODS: We developed a transformer-based deep learning model to detect LVH using single-lead ECG (lead I) combined with demographic variables and benchmarked performance against a 12-lead ECG model within the same framework. The PTB-XL dataset (21,837 cardiologist-annotated ECGs from 18,885 patients) was used. Models were trained on (a) lead I only, (b) lead I plus demographics (age, sex, body mass index), and (c) 12-lead plus demographics. Classification thresholds were selected to achieve ≥90% specificity consistent with a rule-in screening paradigm.\n\nRESULTS: The lead I-only model achieved an area under the curve (AUC) of 0.874 ± 0.062 (sensitivity 69.1% ± 18.9%, specificity 90.1% ± 0.1%). Incorporation of demographic variables improved performance to AUC 0.928 ± 0.017 (sensitivity 84.7% ± 4.2%, specificity 90.6% ± 0.7%). The 12-lead model with demographics achieved AUC 0.939 ± 0.007 (sensitivity 85.9% ± 2.0%, specificity 90.1% ± 0.1%).\n\nCONCLUSIONS: Single-lead ECG combined with demographic variables enables detection of electrocardiographic LVH with performance approaching that of 12-lead ECG models, supporting the feasibility of wearable-based screening pending validation against imaging-confirmed LVH.",
+      "authors": [
+        "Shahana Nandy",
+        "Sneha Nandy",
+        "Siddhartha Dalal"
+      ],
+      "published_on": "2026-09-24",
+      "doi": "10.1080/08998280.2026.2735142",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42784719/",
+      "doi_url": "https://doi.org/10.1080/08998280.2026.2735142"
+    },
+    {
+      "pmid": "42580373",
+      "title": "Artificial intelligence in cardiovascular imaging and risk stratification: From algorithmic discovery to meaningful clinical implication.",
+      "journal": "Trends in cardiovascular medicine",
+      "abstract": "Cardiovascular disease (CVD) remains the leading global cause of mortality, with timely diagnosis and precise risk stratification serving as cornerstones of effective management. Traditional cardiovascular imaging and risk assessment have long been constrained by operator-dependent interpretation, time-intensive manual quantification, and a reliance on static, population-derived diagnostic thresholds. The rapid maturation of artificial intelligence (AI), particularly deep learning (DL), foundation models (FMs), and multimodal integration (MI), has catalyzed a paradigm shift toward automated, quantitative, and patient-specific cardiovascular evaluation. Between 2023 and 2026, AI-driven tools have progressed from retrospective proof-of-concept studies to early prospective clinical validations across echocardiography (EchoCG), cardiac magnetic resonance (CMR), coronary computed tomography angiography (CCTA), and nuclear imaging. Concurrently, AI-enhanced electrocardiography (ECG) and polygenic risk integration have enabled dynamic, longitudinal risk prediction models that outperform conventional scores. Despite these advances, clinical adoption faces substantial hurdles including algorithmic bias, limited generalizability across diverse populations, regulatory fragmentation, workflow integration challenges, and unresolved questions regarding clinical utility and cost-effectiveness. This review critically examines the technological evolution of AI in cardiovascular imaging, evaluates modality-specific applications and emerging digital biomarkers, appraises regulatory and implementation landscapes, and outlines priority research directions. We emphasize that successful integration of AI into cardiovascular care requires rigorous prospective validation, transparent algorithmic governance, equitable data representation, and human-AI collaborative frameworks. As cardiovascular medicine enters the era of precision diagnostics, AI will increasingly serve as a powerful augmentative partner in imaging interpretation, risk stratification, and therapeutic decision-making, provided its meaningful clinical implication is demonstrated through improved patient outcomes.",
+      "authors": [
+        "Xu Xia",
+        "Wasim Ullah Khan",
+        "Qaisar Khan",
+        "Chen Zhong",
+        "Muhammad Shehzad Khan"
+      ],
+      "published_on": "2026-08-11",
+      "doi": "10.1016/j.tcm.2026.08.005",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42580373/",
+      "doi_url": "https://doi.org/10.1016/j.tcm.2026.08.005"
+    },
+    {
+      "pmid": "42551688",
+      "title": "Sampling frequency has architecture-dependent effects on electrocardiogram deep learning classification: Convolutional neural networks are robust, whereas transformers benefit modestly.",
+      "journal": "Heart rhythm",
+      "abstract": "BACKGROUND: Electrocardiograms (ECGs) are deployed across a wide range of environments and frequently operate at varying sampling frequencies, directly influencing bandwidth consumption, storage demands, and battery life.\n\nOBJECTIVE: This study aims to evaluate the impact of ECG sampling frequency on both classification performance and computational cost across convolutional neural network (CNN) and Patch Transformer architectures.\n\nMETHODS: Using the PTB-XL dataset, 15,000 eligible 12-lead ECGs were analyzed at 100, 300, and 500 Hz. A CNN and a Patch Transformer were trained for multilabel classification of 5 diagnostic superclasses: normal, myocardial infarction, ST/T-wave change, conduction disturbance, and hypertrophy. Performance was assessed along with training time, memory use, and inference latency.\n\nRESULTS: CNN performance was relatively stable across sampling frequencies, with macro receiver operating characteristic area under the curve values of 0.895, 0.886, and 0.881 at 100, 300, and 500 Hz, respectively. In contrast, the Patch Transformer showed modest improvement with increasing frequency, with macro receiver operating characteristic area under the curve increasing from 0.856 at 100 Hz to 0.864 at 300 Hz and 0.877 at 500 Hz. Higher sampling frequencies increased computational cost for both architectures, with longer training times, greater memory use, and slower inference. Sensitivity and learning-curve analyses supported architecture-dependent trends across the tested configurations.\n\nCONCLUSION: ECG sampling frequency had modest, architecture-dependent effects on deep learning classification performance. CNNs were robust across 100-500 Hz, whereas the Patch Transformer benefited incrementally from higher temporal resolution at greater computational cost. These findings support a task- and architecture-aware approach to ECG acquisition in resource-constrained settings.",
+      "authors": [
+        "Cole Freedman",
+        "Syed Zawahir Hassan",
+        "Maximo Alvarez",
+        "Peter Elhajj",
+        "Paul Kim",
+        "Sun Kyeong Park",
+        "Chanhyun Park",
+        "Sameer Hirji",
+        "Joshua C Grimm",
+        "Saraschandra Vallabhajosyula",
+        "Michael Nanna",
+        "Alexis Okoh",
+        "Ozan Unlu",
+        "Peter Pantlin",
+        "Arnold Fenrich",
+        "Mauricio Hong"
+      ],
+      "published_on": "2026-08-09",
+      "doi": "10.1016/j.hrthm.2026.07.045",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42551688/",
+      "doi_url": "https://doi.org/10.1016/j.hrthm.2026.07.045"
+    },
+    {
+      "pmid": "42497537",
+      "title": "Dendritic functional heterogeneity with feedback control facilitates stable spatiotemporal representation in spiking neural networks.",
+      "journal": "Neural networks : the official journal of the International Neural Network Society",
+      "abstract": "Stable and accurate spatiotemporal representation is crucial for spiking neural networks (SNNs) to perform well in modeling long sequences. Existing single-compartment models struggle to capture long-term dependencies, while multi-compartment models often neglect the functional complementarity and predictive interactions among dendritic subunits. Both models limit the spatiotemporal representation capacity of SNNs. To overcome these limitations, we propose the Dendritic Feedback Adaptive Leaky Integrate-and-Fire (DF-ALIF) neuron model, which combines dendritic functional heterogeneity with feedback control within a predictive coding framework. Basal compartments of DF-ALIF receive feedforward and recurrent inputs, encoding bottom-up prediction errors via a local excitatory and inhibitory balance mechanism that drives feature detection and pattern reconstruction. In contrast, the apical compartment carries top-down feedback predictions and dynamically modulates the somatic firing threshold via a mismatch mechanism to calibrate neural activity. The synergistic interaction between these compartments mitigates the temporal credit assignment problem and enhances the spatiotemporal representation capabilities of SNNs. On benchmarks including electrocardiogram classification, radar and neuromorphic event-based gesture recognition, image classification, and speech recognition, DF-ALIF demonstrates improved classification accuracy, stable convergence, and enhanced robustness to temporal perturbations. Our work demonstrates a feasible approach to embedding dendritic functional heterogeneity in SNNs and offers a fresh perspective on the design of neuromorphic computing systems.",
+      "authors": [
+        "Qiulin Li",
+        "Junsong Wang",
+        "Jianfang Wu"
+      ],
+      "published_on": "2026-07-25",
+      "doi": "10.1016/j.neunet.2026.109395",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42497537/",
+      "doi_url": "https://doi.org/10.1016/j.neunet.2026.109395"
+    },
+    {
+      "pmid": "42442245",
+      "title": "Learning general representation of 12-lead ECG with a joint-embedding predictive architecture.",
+      "journal": "Neural networks : the official journal of the International Neural Network Society",
+      "abstract": "Electrocardiogram (ECG) captures the heart's electrical signals, offering valuable information for diagnosing cardiac conditions. However, the scarcity of labeled data makes it challenging to fully leverage supervised learning in the medical domain. Self-supervised learning (SSL) offers a promising solution, enabling models to learn from unlabeled data and uncover meaningful patterns. In this paper, we show that masked modeling in the latent space can be a powerful alternative to existing self-supervised methods in the ECG domain. We introduce ECG-JEPA, an SSL model for 12-lead ECG analysis that learns semantic representations of ECG data by predicting in the hidden latent space, bypassing the need to reconstruct raw signals. This approach offers several advantages in the ECG domain: (1) it avoids producing unnecessary details, such as noise, which is common in ECG; and (2) it addresses the limitations of naïve L2 loss between raw signals. Another key contribution is the introduction of Cross-Pattern Attention (CroPA), a specialized masked attention mechanism tailored for 12-lead ECG data. ECG-JEPA is trained on the union of several open ECG datasets, totaling approximately 180,000 samples, and achieves state-of-the-art performance in various downstream tasks including diagnostic classification, feature extraction, and segmentation.",
+      "authors": [
+        "Sehun Kim"
+      ],
+      "published_on": "2026-07-14",
+      "doi": "10.1016/j.neunet.2026.109334",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42442245/",
+      "doi_url": "https://doi.org/10.1016/j.neunet.2026.109334"
+    },
+    {
+      "pmid": "39264208",
+      "title": "Machine Learning Approaches for Automated Diagnosis of Cardiovascular Diseases: A Review of Electrocardiogram Data Applications.",
+      "journal": "Cardiology in review",
+      "abstract": "Cardiovascular diseases (CVDs) have been identified as the leading cause of mortality worldwide. Electrocardiogram (ECG) is a fundamental diagnostic tool used for the diagnosis and detection of these diseases. The new technological tools can help enhance the effectiveness of ECGs. Machine learning (ML) is widely acknowledged as a highly effective approach in the realm of computer-aided diagnostics. This article presents a review of the effectiveness of ML algorithms and deep-learning algorithms in diagnosing, identifying, and classifying CVDs using ECG data. The review identified relevant studies published in the 5 major databases: PubMed, Web of Science (WoS), Scopus, Springer, and IEEE Xplore; between 2021 and 2023, a total of 30 were chosen for the comprehensive quantitative and qualitative. The study demonstrated that different datasets are available online with data related to CVDs. The various ML techniques are employed for the purpose of classification. Based on our investigation, it has been observed that deep learning-based neural network algorithms, such as convolutional neural networks and deep neural networks, have demonstrated superior performance in the detection of entire record data. Furthermore, deep learning showcases its efficacy even when confronted with a scarcity of data. ML approaches utilizing ECG data exhibit a notable proficiency in the realm of diagnosis, hence holding the potential to mitigate the occurrence of disease-related consequences at advanced stages.",
+      "authors": [
+        "Abdelhakim Elmassaoudi",
+        "Samira Douzi",
+        "Mounia Abik"
+      ],
+      "published_on": "2024-09-12",
+      "doi": "10.1097/CRD.0000000000000764",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39264208/",
+      "doi_url": "https://doi.org/10.1097/CRD.0000000000000764"
     },
     {
       "pmid": "43237407",
@@ -157,172 +322,6 @@
       ],
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43210818/",
       "doi_url": "https://doi.org/10.1371/journal.pone.0364306"
-    },
-    {
-      "pmid": "43208899",
-      "title": "Implementation and evaluation of a topological data analysis pipeline for ECG geometric visualization and feature extraction.",
-      "journal": "Technology and health care : official journal of the European Society for Engineering and Medicine",
-      "abstract": "BackgroundTopological data analysis (TDA) may capture beat-to-beat ECG geometry complementary to amplitude-based deep learning, but its target-specific contribution remains unclear.ObjectiveTo implement and evaluate a lightweight TDA pipeline for ECG visualization and determine whether topological features improve multi-label classification when fused with a 1D-CNN.MethodsVietoris-Rips persistent homology was applied to R-peak-segmented 12-lead ECGs from PTB-XL version 1.0.3, producing two-dimensional Holistic Crocker Stacks. Eligible records (n = 20,963) were split using recommended folds for training, validation, and testing. Performance was assessed using bootstrap confidence intervals, paired DeLong tests with Holm adjustment, five random seeds, and ablation analyses.ResultsOn the test fold, fusion achieved a micro-AUC of 0.8852 (95% CI 0.8763-0.8937), compared with 0.8846 (0.8755-0.8935) for the 1D-CNN (difference 0.0007; P = 0.745). Fusion improved Atrial Fibrillation AUC from 0.7991 to 0.8316 (Holm-adjusted P = 0.022), whereas four morphology targets were unchanged or marginally lower. The AFIB gain was positive across all five seeds (0.0282 ± 0.0158; P = 0.016). A deeper ResNet1d achieved an AFIB AUC of 0.9765 without topological input.ConclusionTopological features provide complementary rhythm-related information to a lightweight convolutional encoder, but not an overall micro-AUC improvement. The Holistic Crocker Stack is a partially interpretable feature representation rather than an explanation of classifier decisions.",
-      "authors": [
-        "Zekai Yu",
-        "Feiwei Qin"
-      ],
-      "published_on": "2026-12-18",
-      "doi": "10.1177/09287329261515809",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43208899/",
-      "doi_url": "https://doi.org/10.1177/09287329261515809"
-    },
-    {
-      "pmid": "43153695",
-      "title": "Record-level performance and on-device evaluation of an INT8 CNN for single-lead atrial fibrillation classification.",
-      "journal": "Medical engineering & physics",
-      "abstract": "Single-lead ECG classifiers intended for microcontrollers require record-level performance assessment and direct measurement of on-device execution. We evaluated a compact CNN trained on PhysioNet/CinC2017 and deployed on an STM32F407ZGT6. In the 825-record primary test (76 atrial fibrillation-positive; 9828 windows), INT8 AP was 0.5822 versus 0.5903 for matched FP32 (ΔAP, -0.0081; 95% paired-record bootstrap CI, -0.0216 to 0.0041). The single-seed noninferiority comparison was inconclusive. At the development threshold, sensitivity and specificity were 64.5% and 92.8%. In exploratory comparisons, a PC-onlyR-Rcomparator achieved AP 0.7758 versus 0.5822 on the primary test and 0.5810 versus 0.1837 on 8045 Chapman-Shaoxing records, without tuning on either cohort. Original C and CMSIS-NN 3.1.0 mean preprocessing-plus-inference latencies were 446.6 and 147.8 ms, respectively, within the offline 2.5 s update interval.",
-      "authors": [
-        "Yahui Huang"
-      ],
-      "published_on": "2026-12-09",
-      "doi": "10.1088/1873-4030/aecb75",
-      "publication_types": [
-        "Journal Article",
-        "Evaluation Study"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43153695/",
-      "doi_url": "https://doi.org/10.1088/1873-4030/aecb75"
-    },
-    {
-      "pmid": "43192012",
-      "title": "TEMPO: Order-Aware Temporal Memory and Progressive Multi-scale Fusion for Medical Time Series Classification.",
-      "journal": "IEEE journal of biomedical and health informatics",
-      "abstract": "Accurate classification of medical time series (MedTS) such as electroencephalography (EEG) and electrocardiography (ECG) is crucial for clinical diagnosis, but current deep learning methods are limited. Specifically, Transformer-based models typically rely on static positional encodings or positional biases to represent temporal order, which may provide limited capability for modeling evolving temporal dependencies in medical time series (e.g., the P-QRS-T cycle) and often aggregate multi-scale patterns without explicitly imposing a structured local-to-global integration hierarchy. To address these gaps, we propose TEMPO, a dual-path architecture built on Order-Aware Temporal Memory and Progressive Multi-scale Fusion. Our approach incorporates three core innovations: a Temporal Memory Path that employs a single-pass Patch-LSTM to capture long-range dependencies and generate reusable context; a Hybrid Cross-Attention mechanism that separates content representation learning from recurrent temporal-context modeling by enabling an evolving content query to interact with a stable, reusable temporal memory representation (keys/values); and a Progressive Multi-scale Fusion strategy that hierarchically integrates transient features with global rhythms through a structured fine-to-coarse process. On four clinical benchmarks (APAVA, ADFTD for EEG; PTB, PTB-XL for ECG), TEMPO achieves competitive performance across four EEG and ECG benchmarks, achieving the highest average Macro-F1 performance while maintaining strong AUROC and AUPRC results compared with existing approaches. It also shows greater robustness, with an average 54.5% reduction in seed-wise standard deviation compared with Medformer. These results demonstrate that integrating recurrent temporal context with structured multi-scale interaction provides an effective framework for MedTS analysis.",
-      "authors": [
-        "Guozhi Zhang",
-        "Lishi Zhang",
-        "Huifang Ma",
-        "Zixuan Liu",
-        "Yabin Li"
-      ],
-      "published_on": "2026-12-15",
-      "doi": "10.1109/JBHI.2026.3762670",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43192012/",
-      "doi_url": "https://doi.org/10.1109/JBHI.2026.3762670"
-    },
-    {
-      "pmid": "43148185",
-      "title": "A systematic investigation of frequency-domain supervision for deep-learning ECG denoising.",
-      "journal": "Biomedical physics & engineering express",
-      "abstract": "Deep-learning ECG denoisers are almost always trained with a time-domain mean-squared-error (MSE) objective, which does not represent the spectral characteristics of signal or noise. This study investigated whether an added frequency-domain loss improves ECG denoising across architectures and databases. Nine architectures-a denoising autoencoder, standard and lightweight U-Nets (LUNet), an attention U-Net, a bidirectional LSTM, a Transformer, and ResNet-18/50/101-together with FIR/IIR baselines, were trained on MIT-BIH and evaluated in-domain and, for generalisation, on PTB; a frequency-domain term based on the mean absolute error between clean and reconstructed magnitude spectra was added to the MSE loss via a scalar weight, characterised by a sweep on the strongest in-domain model and then applied unchanged to all nine architectures. Performance depended more on architectural design than on parameter count: a lightweight network matched architectures three orders of magnitude larger. The bidirectional LSTM and Transformer led in domain; every deep model lost several decibels out of domain. The best-performing weight among those tested was applied across all nine architectures with three training seeds: five architectures gained in domain, three were unchanged, and the Transformer regressed with one seed diverging; the bidirectional LSTM and LUNet showed gains on both databases. Localisation accuracy also dropped substantially across databases. Architectural choice, rather than model size, is the more informative predictor of denoising performance within the scope of this study, and cross-database robustness rather than in-domain accuracy is the more pressing open problem. A lightly weighted frequency-domain loss offers a simple, architecture-agnostic improvement with a characterised weight response and a documented failure mode at high weights.",
-      "authors": [
-        "Saad N Hamed",
-        "Sarmad F Ismael"
-      ],
-      "published_on": "2026-12-07",
-      "doi": "10.1088/2057-1976/aecad5",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43148185/",
-      "doi_url": "https://doi.org/10.1088/2057-1976/aecad5"
-    },
-    {
-      "pmid": "43168586",
-      "title": "Does Electrocardiogram-Based Artificial Intelligence Detect Aortic Stenosis Solely Through Conventional Left Ventricular Hypertrophy Voltage Criteria?: An Analysis of the Clinical Deep Data Accumulation System (CLIDAS) Database.",
-      "journal": "Circulation reports",
-      "abstract": "BACKGROUND: Aortic stenosis (AS) is a progressive valvular disease associated with poor prognosis once symptoms develop, yet routine echocardiographic screening is impractical. While artificial intelligence (AI)-based electrocardiogram (ECG) models have shown promise for AS detection, it remains unclear whether they primarily reflect conventional left ventricular hypertrophy (LVH) voltage criteria or capture additional ECG features.\n\nMETHODS AND RESULTS: We developed a deep learning model using 244,816 ECGs from 51,713 patients across 6 academic institutions in Japan (Clinical Deep Data Accumulation System [CLIDAS] database). AS labels were derived from inpatient Diagnosis Procedure Combination (DPC) codes. The model achieved an area under the receiver operating characteristic curve (AUC) of 0.849 (95% confidence interval 0.832-0.865) in the independent test cohort, with consistent performance across institutions, sex, and age. At a threshold of 0.1, sensitivity was 79.1%, specificity was 73.9%, and negative predictive value (NPV) was 98.0%. Conventional LVH voltage criteria (Sokolow-Lyon AUC 0.706; Cornell AUC 0.692) showed lower performance, and adding them to the AI model conferred no incremental benefit (AUC 0.849 vs. 0.847). Gradient-weighted class activation mapping (Grad-CAM) revealed predominant attention around QRS complexes in limb leads, beyond regions typically assessed in LVH evaluation.\n\nCONCLUSIONS: This multicenter AI-ECG model demonstrated strong discrimination for AS and captured ECG features beyond conventional LVH voltage criteria. The high NPV suggests it may be useful as a rule-out tool.",
-      "authors": [
-        "Takenobu Shimada",
-        "Satoshi Kodera",
-        "Shinnosuke Sawano",
-        "JingChuan Guan",
-        "Wataru Saitoh",
-        "Shiho Wakasa",
-        "Shinji Ito",
-        "Tomoya Yanagishita",
-        "Yusuke Hayashi",
-        "Atsushi Shibata",
-        "Asahiro Ito",
-        "Kenichiro Otsuka",
-        "Yasutomi Higashikuni",
-        "Hiroshi Okamura",
-        "Kenichi Tsujita",
-        "Koichi Node",
-        "Osamu Yamaguchi",
-        "Hisaki Makimoto",
-        "Tomoyuki Kabutoya",
-        "Yasushi Imai",
-        "Masaharu Nakayama",
-        "Hisahiko Sato",
-        "Hideo Fujita",
-        "Takahide Kohro",
-        "Tetsuya Matoba",
-        "Norihiko Takeda",
-        "Daiju Fukuda",
-        "Ryozo Nagai",
-        "CLIDAS Research Group"
-      ],
-      "published_on": "2026-12-11",
-      "doi": "10.1253/circrep.CR-26-0209",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43168586/",
-      "doi_url": "https://doi.org/10.1253/circrep.CR-26-0209"
-    },
-    {
-      "pmid": "43165897",
-      "title": "Transfer learning based customized convolutional neural network with SqueezeNet for heart disease classification using ECG signal image.",
-      "journal": "Computer methods in biomechanics and biomedical engineering",
-      "abstract": "Heart disease remains the main cause of death. Worldwide, nearly one-third of all deaths were caused by heart-related conditions. Early detection of disease can reduce the death rate. Unfortunately, this disease cannot always be detected accurately. Recently, many approaches have utilized ECG signal images for heart disease detection and classification. However, these models have drawbacks like classification inaccuracies, higher computational cost, and higher computational time. For that reason, CTSNet (Customized Transfer Learning enabled CNN with Squeezenet) model-based heart disease classification is proposed in this work, which has four major stages, such as pre-processing, feature extraction, data augmentation, as well as classification. Initially, the electrocardiogram (ECG) signal image from the dataset is pre-processed via the Modified Median Filtering (M-MF) technique. From this pre-processed image, we have extracted the shape features, M-LGTP-based features, color features and statistical features. Then these features were augmented using a random sampling process, and these augmented images were subjected to a classification process. In the classification stage, the heart diseases were classified using the CTSNet model. This CTSNet model is the hybridization of Transfer Learning-based Customized CNN (CCNN-TL) and SqueezeNet models. During the classification, both models received augmented features as input and then the classification output (scores) from both classifiers were effectively fused by the Improved Fuzzy Rank-based Score Level Fusion (IFR-SLF) technique. The CTSNet model's effectiveness is proven by the experimental findings. Experimental results demonstrate that the proposed CTSNet achieves a high accuracy of 0.978, showing its effectiveness for ECG-based heart disease classification.",
-      "authors": [
-        "Sunkara Venkata Kishore Babu",
-        "Mukkoti Maruthi Venkata Chalapathi"
-      ],
-      "published_on": "2026-12-10",
-      "doi": "10.1080/10255842.2026.2773606",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43165897/",
-      "doi_url": "https://doi.org/10.1080/10255842.2026.2773606"
-    },
-    {
-      "pmid": "43246078",
-      "title": "Energy-efficient Wearable Device for Continuous Electrocardiography Acquisition and Immediate Cardiac Arrhythmia Classification.",
-      "journal": "Journal of medical signals and sensors",
-      "abstract": "BACKGROUND: Cardiovascular diseases remain one of the leading causes of mortality worldwide, highlighting the need for continuous and reliable cardiac monitoring systems capable of supporting early diagnosis of arrhythmias. Recent advances in wearable sensing technologies and embedded artificial intelligence have created new opportunities for intelligent ambulatory electrocardiography (ECG) monitoring. However, many existing studies primarily focus on either developing sophisticated deep learning algorithms or designing wearable acquisition hardware independently, while relatively few present an integrated end-to-end framework combining both aspects with clinically acquired data.\n\nMETHODS: This paper presents an integrated wearable ECG monitoring system consisting of a dedicated ECG acquisition platform, clinically collected ECG recordings, and a lightweight fully convolutional neural network designed for resource-constrained embedded implementation.\n\nRESULTS: The proposed wearable hardware was developed to continuously acquire ECG signals, and a comprehensive clinical dataset was established through hospital-based data collection using the developed device. A lightweight fully convolutional neural network was subsequently designed to perform automatic ECG classification while maintaining low computational complexity suitable for portable embedded platforms.\n\nCONCLUSION: Experimental results demonstrate that the proposed framework achieves reliable arrhythmia classification performance while preserving computational efficiency required for real-time embedded deployment. The combination of wearable ECG acquisition, clinically acquired data, and lightweight deep learning provides an effective end-to-end solution for practical intelligent cardiac monitoring systems and demonstrates the feasibility of integrating embedded artificial intelligence into wearable healthcare applications.",
-      "authors": [
-        "Mohammad Hossein Vafaie",
-        "Hamidreza Besharatnejad"
-      ],
-      "published_on": "2026-12-28",
-      "doi": "10.4103/jmss.jmss_9_26",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43246078/",
-      "doi_url": "https://doi.org/10.4103/jmss.jmss_9_26"
-    },
-    {
-      "pmid": "43177315",
-      "title": "An Ultra-Lightweight Memory-Centric Accelerator for Edge ECG Classification Using RISC-V Custom Instructions.",
-      "journal": "Sensors (Basel, Switzerland)",
-      "abstract": "Wearable electrocardiogram (ECG) monitors need arrhythmia classifiers that fit tens of kilobytes of memory, and ECG accelerators usually fix the network in the datapath, read it from a configuration memory, or depend on a separate host processor. This paper configures the network through the instruction set instead. A PicoRV32 RISC-V core drives a 1D convolutional neural network (CNN) accelerator with custom instructions on its co-processor interface (PCPI): each layer is one instruction that carries a 31-bit context word and the layer's parameter addresses, so plain, residual and Inception networks are only firmware, stay resident together and can be chosen per beat. Against a context RAM on the same SoC, this removes the context memory, widens the timing slack from 0.228 to 0.383 ns and switches networks at zero cost instead of 30k-98k cycles; five data instructions cut a whole beat by 3.8-8.7× for 1.5% more LUTs. Each of the 24 DSP-free processing elements owns one local memory, giving 34-36 operations per byte of shared traffic. On an Artix-7 at 100 MHz (14.3k LUTs), the SoC reaches 96.1-96.2% accuracy intra-patient and 91.1-94.1% on unseen patients and is bit-exact with the golden model on every test beat. A beat takes 50-66 μs of accelerator time and, measured on the board, 5.1-6.5 μJ above idle. Streaming whole records, the board classifies every beat without loss up to 288 beats per minute.",
-      "authors": [
-        "Phuc-Nghi Huynh",
-        "Cong-Kha Pham"
-      ],
-      "published_on": "2026-12-12",
-      "doi": "10.3390/s26237731",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43177315/",
-      "doi_url": "https://doi.org/10.3390/s26237731"
     }
   ],
   "error": null,
